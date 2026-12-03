@@ -45,3 +45,9 @@ test('the former spicy budget prompt offers two explicitly unverified leads', as
   ]);
   assert.equal(spicyBudgetLeads('No spicy dishes under $10', catalog), null);
 });
+
+test('alternate wording still finds pizza, coffee and froyo', () => {
+  for (const prompt of ['Any pizzerias nearby?', 'Where are the cafés?', 'I feel like fro-yo', 'Who has a slice of pizza?']) {
+    assert.ok(searchCatalog(prompt, catalog).recommendations.length > 0, prompt);
+  }
+});

@@ -2,6 +2,12 @@
 
 Big Back Breakers helps Berkeley students choose a restaurant. Ask in your own words, compare options, or follow up with a new constraint. GPT-5 mini uses a curated Firestore catalog to answer. The catalog only supports facts that have been recorded, so the app may ask a question or tell you that it cannot verify current hours or availability.
 
+## Recipes, shopping, and meals
+
+Use **Recipes & meal plan** to import ingredients from recipe pages hosted by Allrecipes, Budget Bytes, Serious Eats, Smitten Kitchen, RecipeTin Eats, BBC Good Food, Simply Recipes, or Food Network when the page exposes recipe metadata. If a social site does not expose its recipe through the link, paste the caption or transcript, or upload MP3, M4A, WAV, or WebM audio up to 6 MB. Caption and audio extraction use the configured OpenAI account. Review the results before saving.
+
+Saved recipes, shopping selections, and the seven-day plan live in this browser. The shopping list groups identical ingredient lines and displays the recipes that use them. Quantities with different units or quantities stay separate. Use **Cook** or **Eat out** for each day.
+
 ## Develop
 
 Use Node.js 22 or newer.
@@ -38,14 +44,14 @@ firebase emulators:exec --only firestore --config firebase.emulator.json --proje
 
    The app can read up to 500 restaurants. Omit prices or details you cannot verify. Test that the catalog includes meaningful coverage for the demo prompts.
 3. Review the project's deployed Firestore rules. Merge the `bbbRestaurants` match from `catalog/emulator.rules` with the existing rules if public catalog reads are desired. The function reads with the Admin SDK. Check that other rules cannot grant browser writes to the catalog or client access to `bbbInternal`. That collection holds the daily request counter. The separate emulator rules file is for local verification and is excluded from Firebase deployment.
-4. With Firebase CLI access, store the OpenAI key in Secret Manager and deploy the function:
+4. With Firebase CLI access, store the OpenAI key in Secret Manager and deploy both functions:
 
    ```sh
    firebase functions:secrets:set OPENAI_API_KEY --project crup-project
-   firebase deploy --only functions:restaurantChat --project crup-project
+   firebase deploy --only functions:restaurantChat,functions:importRecipe --project crup-project
    ```
 
-The key stays server-side. The app sends the recent chat and catalog to OpenAI for each reply and does not save conversation history in Firestore. The site uses anonymous Firebase sessions and a shared limit of 200 model requests per UTC day.
+The key stays server-side. Chat sends the recent conversation and catalog to OpenAI. Recipe extraction sends the supplied caption or audio to OpenAI. The app does not save conversation history, captions, or audio in Firestore. The site uses anonymous Firebase sessions and a shared limit of 200 model requests per UTC day.
 
 ## Import the Berkeley listings
 
