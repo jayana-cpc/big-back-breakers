@@ -1,0 +1,10 @@
+{
+  "functions": {"source": "functions", "runtime": "nodejs22"},
+  "firestore": {"rules": "catalog/emulator.rules"},
+  "emulators": {
+    "functions": {"port": 5001},
+    "auth": {"port": 9099},
+    "firestore": {"port": 8080},
+    "ui": {"enabled": true}
+  }
+}

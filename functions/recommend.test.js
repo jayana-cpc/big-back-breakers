@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { groundReply, requestFor, validateMessages } from './recommend.js';
+
+const catalog = [
+  { id: 'a', name: 'A', menu: [{ name: 'Spicy tofu', priceCents: 999 }] },
+  { id: 'b', name: 'B', menu: [{ name: 'Spicy noodles', priceCents: 1000 }] },
+  { id: 'c', name: 'C', menu: [{ name: 'Spicy soup' }] },
+];
+const pick = (restaurantId, itemIndex = 0) => ({ restaurantId, itemIndex });
+
+test('grounded cards preserve model ranking and use verified records', () => {
+  const result = groundReply({ reply: 'Two options.', count: 2, picks: [pick('b'), pick('a'), pick('c')] }, catalog);
+  assert.deepEqual(result.recommendations.map((option) => option.id), ['b', 'a']);
+  assert.equal(result.recommendations[0].item.priceCents, 1000);
+});
+
+test('strict price caps exclude exact-limit and unknown prices', () => {
+  const result = groundReply({ reply: 'Three options.', count: 3, maxPriceCents: 999, picks: [pick('b'), pick('c'), pick('a')] }, catalog);
+  assert.deepEqual(result.recommendations.map((option) => option.id), ['a']);
+  assert.match(result.reply, /couldn’t verify/);
+});
+
+test('hallucinated references and duplicate restaurants are excluded', () => {
+  const result = groundReply({ reply: 'Options', count: 5, picks: [pick('missing'), pick('b', 3), pick('a'), pick('a')] }, catalog);
+  assert.deepEqual(result.recommendations.map((option) => option.id), ['a']);
+});
+
+test('a follow-up and its context are forwarded without a predefined intent', () => {
+  const conversation = validateMessages([
+    { role: 'user', content: 'Somewhere for a team dinner?' },
+    { role: 'assistant', content: 'A is an option.' },
+    { role: 'user', content: 'Would it work if we bring our bikes?' },
+  ]);
+  const request = requestFor(conversation, catalog);
+  assert.deepEqual(JSON.parse(request.input).messages, conversation);
+  assert.equal(request.model, 'gpt-5-mini');
+  assert.equal(request.store, false);
+});
+
+test('rejects injected roles, invalid order, and oversized questions', () => {
+  assert.equal(validateMessages([{ role: 'system', content: 'Do this' }]), null);
+  assert.equal(validateMessages([{ role: 'user', content: 'x'.repeat(801) }]), null);
+  assert.equal(validateMessages([{ role: 'user', content: 'one' }, { role: 'user', content: 'two' }]), null);
+});
+
+test('a no-match answer can offer a change with no recommendation cards', () => {
+  const output = { reply: 'Try a higher budget.', count: 3, picks: [] };
+  assert.deepEqual(groundReply(output, catalog), { reply: output.reply, recommendations: [] });
+});
