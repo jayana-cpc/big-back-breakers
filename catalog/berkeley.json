@@ -4,7 +4,7 @@
     "name": "85C Bakery Cafe",
     "address": "21 Shattuck Sq, Berkeley, CA",
     "sourceDate": "2018-09-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery",
       "cafe"
@@ -28,7 +28,7 @@
     "name": "A'Cuppa Tea",
     "address": "2992 College Ave, Berkeley, CA",
     "sourceDate": "2019-01-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -39,7 +39,7 @@
     "name": "Abe'S Pizza",
     "address": "2340 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -50,7 +50,7 @@
     "name": "Ada'S Cafe",
     "address": "3075 Adeline St, Berkeley, CA",
     "sourceDate": "2018-11-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -61,7 +61,7 @@
     "name": "Afc Sushi @ Safeway #691",
     "address": "1444 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -72,7 +72,7 @@
     "name": "Ain'T Normal Cafe",
     "address": "1200 10Th St, Berkeley, CA",
     "sourceDate": "2018-08-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -83,7 +83,7 @@
     "name": "Akemi Japanese Restaurant",
     "address": "1695 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -94,7 +94,7 @@
     "name": "Aki Japanese Restaurant",
     "address": "2505-C Hearst Ave, Berkeley, CA",
     "sourceDate": "2018-08-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -105,7 +105,7 @@
     "name": "Alcatraz Market",
     "address": "1601 Alcatraz Ave, Berkeley, CA",
     "sourceDate": "2018-08-13",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -116,7 +116,7 @@
     "name": "Alex Market",
     "address": "2440 Sacramento St, Berkeley, CA",
     "sourceDate": "2019-01-30",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -127,7 +127,7 @@
     "name": "Alfonso'S Cafe",
     "address": "2309 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-10-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -138,7 +138,7 @@
     "name": "Algorithm Coffee",
     "address": "1122 University Ave, Berkeley, CA",
     "sourceDate": "2018-10-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -149,7 +149,7 @@
     "name": "Allegro Coffee Roasters @ Whole Foods",
     "address": "1025 Gilman St, Berkeley, CA",
     "sourceDate": "2018-10-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -171,7 +171,7 @@
     "name": "Anchalee Thai Cuisine",
     "address": "1094 96 Dwight Wy, Berkeley, CA",
     "sourceDate": "2018-10-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -183,7 +183,7 @@
     "name": "Angeline'S Louisiana Kitchen",
     "address": "2261 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -194,7 +194,7 @@
     "name": "Arinel Pizza",
     "address": "2109 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-11-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -205,7 +205,7 @@
     "name": "Artichoke Basille'S Pizza",
     "address": "2590 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -216,7 +216,7 @@
     "name": "Artis Coffee Roasters",
     "address": "1717 4Th St, Berkeley, CA",
     "sourceDate": "2018-08-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -227,7 +227,7 @@
     "name": "Asha Tea House",
     "address": "2086 University Ave, Berkeley, CA",
     "sourceDate": "2019-02-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -238,7 +238,7 @@
     "name": "Bagel Street Cafe",
     "address": "2148 Center St, Berkeley, CA",
     "sourceDate": "2018-12-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bagels",
       "cafe"
@@ -250,7 +250,7 @@
     "name": "Baiano Pizzeria",
     "address": "1916 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2018-09-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -272,7 +272,7 @@
     "name": "Bangkok Noodles",
     "address": "1958 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-09-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "noodles"
     ],
@@ -283,7 +283,7 @@
     "name": "Bartavelle Coffee & Wine Bar",
     "address": "1603 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-09-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -294,7 +294,7 @@
     "name": "Bear'S Ramen House",
     "address": "2521-D Durant Ave, Berkeley, CA",
     "sourceDate": "2018-11-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "noodles"
     ],
@@ -305,7 +305,7 @@
     "name": "Ben & Jerry'S Ice Cream",
     "address": "2130 Center St, Berkeley, CA",
     "sourceDate": "2018-08-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "ice cream"
     ],
@@ -316,7 +316,7 @@
     "name": "Berkeley Bagels",
     "address": "1281 Gilman St, Berkeley, CA",
     "sourceDate": "2018-10-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bagels"
     ],
@@ -327,7 +327,7 @@
     "name": "Berkeley Bowl Kitchen",
     "address": "2020 Oregon St, Berkeley, CA",
     "sourceDate": "2018-12-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -338,7 +338,7 @@
     "name": "Berkeley Bowl Market Place",
     "address": "2020 Oregon St, Berkeley, CA",
     "sourceDate": "2018-12-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -349,7 +349,7 @@
     "name": "Berkeley Bowl West #6-Mezz Kitchen",
     "address": "920 Heinz Ave, Berkeley, CA",
     "sourceDate": "2019-01-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -360,7 +360,7 @@
     "name": "Berkeley Thai House",
     "address": "2511 Channing Wy, Berkeley, CA",
     "sourceDate": "2019-01-30",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -371,7 +371,7 @@
     "name": "Bette'S Oceanview Diner",
     "address": "1807-A Fourth St, Berkeley, CA",
     "sourceDate": "2018-09-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -382,7 +382,7 @@
     "name": "Bkk Thai Cuisine",
     "address": "1459 University Ave, Berkeley, CA",
     "sourceDate": "2018-05-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -394,7 +394,7 @@
     "name": "Blue Bottle Coffee",
     "address": "2118 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-09-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -405,7 +405,7 @@
     "name": "Bobby G'S Pizzeria",
     "address": "2074 University Ave, Berkeley, CA",
     "sourceDate": "2019-01-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -416,7 +416,7 @@
     "name": "Bongo Burger",
     "address": "2154 Center St, Berkeley, CA",
     "sourceDate": "2019-01-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "burgers"
     ],
@@ -427,7 +427,7 @@
     "name": "Bopshop Korean Kitchen",
     "address": "1823 Solano Ave, Berkeley, CA",
     "sourceDate": "2019-01-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Korean",
       "restaurant"
@@ -439,7 +439,7 @@
     "name": "Brazil Cafe",
     "address": "1960 University Ave, Berkeley, CA",
     "sourceDate": "2018-10-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -450,7 +450,7 @@
     "name": "Brazilian Bread Cafe",
     "address": "1707 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-07-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery",
       "cafe"
@@ -462,7 +462,7 @@
     "name": "Breakthrough Sushi",
     "address": "2428 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2017-11-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -473,7 +473,7 @@
     "name": "Broom Bush Cafe",
     "address": "2725 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2019-01-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -484,7 +484,7 @@
     "name": "Burger Meister",
     "address": "2237 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "burgers"
     ],
@@ -506,7 +506,7 @@
     "name": "Cactus Taqueria Solano",
     "address": "1881 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -517,7 +517,7 @@
     "name": "Cafe 64",
     "address": "800 Dwight Wy, Berkeley, CA",
     "sourceDate": "2018-11-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -528,7 +528,7 @@
     "name": "Cafe Buenos Aires",
     "address": "2999 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -539,7 +539,7 @@
     "name": "Cafe Du Sud, Inc.",
     "address": "724 Allston Wy, Berkeley, CA",
     "sourceDate": "2018-09-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -550,7 +550,7 @@
     "name": "Cafe Durant",
     "address": "2517-C Durant Ave, Berkeley, CA",
     "sourceDate": "2018-10-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -561,7 +561,7 @@
     "name": "Cafe Leila",
     "address": "1724 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -572,7 +572,7 @@
     "name": "Cafe M",
     "address": "1799 Fourth St, Berkeley, CA",
     "sourceDate": "2018-09-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -583,7 +583,7 @@
     "name": "Cafe Milano",
     "address": "2522 Bancroft Wy, Berkeley, CA",
     "sourceDate": "2019-01-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -594,7 +594,7 @@
     "name": "Cafe Nosdos",
     "address": "1930 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2018-08-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -605,7 +605,7 @@
     "name": "Cafe Platano Partnership",
     "address": "2042 University Ave, Berkeley, CA",
     "sourceDate": "2018-08-13",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -616,7 +616,7 @@
     "name": "Cafe Rio",
     "address": "2146 Center St, Berkeley, CA",
     "sourceDate": "2018-11-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -627,7 +627,7 @@
     "name": "Cafe Strada",
     "address": "2300 College Ave, Berkeley, CA",
     "sourceDate": "2018-08-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -638,7 +638,7 @@
     "name": "Cafe Tibet",
     "address": "2020 University Ave, Berkeley, CA",
     "sourceDate": "2018-10-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -649,7 +649,7 @@
     "name": "Cafe V",
     "address": "2056 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-10-25",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -671,7 +671,7 @@
     "name": "Camille'S Vietnamese Cuisine",
     "address": "2507-C Hearst Ave, Berkeley, CA",
     "sourceDate": "2018-07-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -682,7 +682,7 @@
     "name": "Cancun Taqueria",
     "address": "2134 Allston Wy, Berkeley, CA",
     "sourceDate": "2018-12-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -693,7 +693,7 @@
     "name": "Casa Latina Bakery",
     "address": "1805 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-07-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -704,7 +704,7 @@
     "name": "Catahoula Coffee Company",
     "address": "2080 4Th St, Berkeley, CA",
     "sourceDate": "2018-08-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -715,7 +715,7 @@
     "name": "Cedar Market 1615/1099",
     "address": "1601 California St, Berkeley, CA",
     "sourceDate": "2018-11-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -726,7 +726,7 @@
     "name": "Celia'S Mexican Restaurant",
     "address": "1841 Euclid Ave, Berkeley, CA",
     "sourceDate": "2019-01-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -738,7 +738,7 @@
     "name": "Cha-Ya Restaurant",
     "address": "1688 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -749,7 +749,7 @@
     "name": "Chaat Cafe",
     "address": "1902 University Ave, Berkeley, CA",
     "sourceDate": "2018-10-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -760,7 +760,7 @@
     "name": "Chang Luong Restaurant",
     "address": "2517 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-10-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -771,7 +771,7 @@
     "name": "Chatte Tea & Desserts",
     "address": "2575 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-11-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -782,7 +782,7 @@
     "name": "Chipotle Mexican Grill",
     "address": "1050 Gilman St, Berkeley, CA",
     "sourceDate": "2018-09-25",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -794,7 +794,7 @@
     "name": "Chipotle Mexican Grill",
     "address": "2311 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-08-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -806,7 +806,7 @@
     "name": "Chloe Cafe",
     "address": "2080 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2019-01-31",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -817,7 +817,7 @@
     "name": "City Lee Market",
     "address": "2700 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2018-08-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -828,7 +828,7 @@
     "name": "Coffee Conscious",
     "address": "1312 Gilman St, Berkeley, CA",
     "sourceDate": "2018-10-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -839,7 +839,7 @@
     "name": "Coffee Sack",
     "address": "2701 College Ave, Berkeley, CA",
     "sourceDate": "2019-02-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -850,7 +850,7 @@
     "name": "Coro Coffee Room",
     "address": "2324 5Th St, Berkeley, CA",
     "sourceDate": "2018-08-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -861,7 +861,7 @@
     "name": "Country Cheese Coffee Market",
     "address": "1578 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "market"
@@ -873,7 +873,7 @@
     "name": "Creekwood Restaurant",
     "address": "3121 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-12-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -884,7 +884,7 @@
     "name": "D'Yar Restaurant",
     "address": "1866 Euclid Ave, Berkeley, CA",
     "sourceDate": "2019-01-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -895,7 +895,7 @@
     "name": "Da Lian Restaurant",
     "address": "1674 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -906,7 +906,7 @@
     "name": "Dara Thai/Lao Cuisine",
     "address": "1549 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-06-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -918,7 +918,7 @@
     "name": "Ddc Cafe",
     "address": "2017 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -929,7 +929,7 @@
     "name": "Detour Cafe",
     "address": "2001 Dwight Wy, Berkeley, CA",
     "sourceDate": "2019-01-30",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -940,7 +940,7 @@
     "name": "Diyar Mediterranian Cuisine",
     "address": "2511 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -951,7 +951,7 @@
     "name": "Domino'S Pizza",
     "address": "3264 Adeline St, Berkeley, CA",
     "sourceDate": "2019-02-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -962,7 +962,7 @@
     "name": "Doubletree Bay Grill",
     "address": "200 Marina Blvd, Berkeley, CA",
     "sourceDate": "2018-09-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -973,7 +973,7 @@
     "name": "Doubletree Cafe",
     "address": "200 Marina Blvd, Berkeley, CA",
     "sourceDate": "2018-09-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -984,7 +984,7 @@
     "name": "Dream Fluff Donuts",
     "address": "2637 Ashby Ave, Berkeley, CA",
     "sourceDate": "2018-10-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "donuts"
     ],
@@ -995,7 +995,7 @@
     "name": "E-Z Stop Deli",
     "address": "2233 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli"
     ],
@@ -1006,7 +1006,7 @@
     "name": "Easy Market",
     "address": "3045 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2019-01-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1017,7 +1017,7 @@
     "name": "Eat @ Thai",
     "address": "1181 University Ave, Berkeley, CA",
     "sourceDate": "2018-09-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1028,7 +1028,7 @@
     "name": "Enedina Taqueria",
     "address": "3001 E Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-01-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -1039,7 +1039,7 @@
     "name": "Ethiopia Restaurant",
     "address": "2955 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-02-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1050,7 +1050,7 @@
     "name": "Ethiopian Restaurant",
     "address": "3212 Adeline St, Berkeley, CA",
     "sourceDate": "2018-11-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Ethiopian",
       "restaurant"
@@ -1074,7 +1074,7 @@
     "name": "Extreme Pizza",
     "address": "3204 College Ave, Berkeley, CA",
     "sourceDate": "2018-12-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1085,7 +1085,7 @@
     "name": "Extreme Pizza",
     "address": "2352 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1096,7 +1096,7 @@
     "name": "Far Leaves Tea",
     "address": "2626 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-08-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -1107,7 +1107,7 @@
     "name": "Fast Foods Restaurant",
     "address": "1782 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1118,7 +1118,7 @@
     "name": "Fellini Coffee Bar",
     "address": "1401 University Ave, Berkeley, CA",
     "sourceDate": "2018-07-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -1129,7 +1129,7 @@
     "name": "Fieldwork Brewery",
     "address": "1160 6Th St, Berkeley, CA",
     "sourceDate": "2018-09-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pub"
     ],
@@ -1140,7 +1140,7 @@
     "name": "Fondue Fred And Cafe Fred",
     "address": "2556 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-05-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1151,7 +1151,7 @@
     "name": "Food Town Market",
     "address": "3049 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-10-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1162,7 +1162,7 @@
     "name": "Fournee Bakery",
     "address": "2912 Domingo St, Berkeley, CA",
     "sourceDate": "2019-02-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -1173,7 +1173,7 @@
     "name": "Franklin Bros. Market",
     "address": "901 Bancroft Way, Berkeley, CA",
     "sourceDate": "2018-01-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1184,7 +1184,7 @@
     "name": "Fresco Mexican Grill",
     "address": "2177-A Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-11-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -1196,7 +1196,7 @@
     "name": "Friendly Market",
     "address": "127 Berkeley Sq, Berkeley, CA",
     "sourceDate": "2018-06-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1207,7 +1207,7 @@
     "name": "Gai Barn Thai",
     "address": "2985 College Ave, Berkeley, CA",
     "sourceDate": "2019-02-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1218,7 +1218,7 @@
     "name": "Gallegos Mexican Food",
     "address": "2200 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-12-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican"
     ],
@@ -1229,7 +1229,7 @@
     "name": "Gecko-Gecko Thai-Calif. Eatery",
     "address": "2101 Milvia St, Berkeley, CA",
     "sourceDate": "2018-10-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1240,7 +1240,7 @@
     "name": "Genji Sushi",
     "address": "3000 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -1251,7 +1251,7 @@
     "name": "Giant Bongo Burger",
     "address": "1839 Euclid Ave, Berkeley, CA",
     "sourceDate": "2019-01-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "burgers"
     ],
@@ -1262,7 +1262,7 @@
     "name": "Giant Bongo Burger",
     "address": "2505 Dwight Wy, Berkeley, CA",
     "sourceDate": "2019-01-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "burgers"
     ],
@@ -1273,7 +1273,7 @@
     "name": "Giin Thai Canteen",
     "address": "3278 Adeline St, Berkeley, CA",
     "sourceDate": "2019-01-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1284,7 +1284,7 @@
     "name": "Gilman Grill",
     "address": "1300 4Th St, Berkeley, CA",
     "sourceDate": "2018-09-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1295,7 +1295,7 @@
     "name": "Gioia Pizzeria",
     "address": "1586 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1306,7 +1306,7 @@
     "name": "Gold Leaf Cafe",
     "address": "1947 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2018-12-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1317,7 +1317,7 @@
     "name": "Gordito Amigos Taqueria",
     "address": "2404 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-11-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -1328,7 +1328,7 @@
     "name": "Gordo Taqueria",
     "address": "2989 College Ave, Berkeley, CA",
     "sourceDate": "2019-01-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -1339,7 +1339,7 @@
     "name": "Guerilla Cafe",
     "address": "1620 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-06-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1350,7 +1350,7 @@
     "name": "Halal Food Market",
     "address": "1964 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-12-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1361,7 +1361,7 @@
     "name": "Happy Donuts",
     "address": "1041 Gilman St, Berkeley, CA",
     "sourceDate": "2018-11-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "donuts"
     ],
@@ -1372,7 +1372,7 @@
     "name": "Heat Cafe",
     "address": "2364 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1383,7 +1383,7 @@
     "name": "Henry'S Pub",
     "address": "2600 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-08-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pub"
     ],
@@ -1394,7 +1394,7 @@
     "name": "Highwire Coffee Roasters",
     "address": "2049 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-09-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -1405,7 +1405,7 @@
     "name": "Hissho Sushi",
     "address": "1550 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-09-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -1416,7 +1416,7 @@
     "name": "Hopkins Street Bakery",
     "address": "1584 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-25",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -1427,7 +1427,7 @@
     "name": "Ike'S Love & Sandwiches",
     "address": "2172 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sandwiches"
     ],
@@ -1438,7 +1438,7 @@
     "name": "Imm Thai",
     "address": "2068 University Ave, Berkeley, CA",
     "sourceDate": "2019-01-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1449,7 +1449,7 @@
     "name": "Imperial Tea Court",
     "address": "1511-F Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -1460,7 +1460,7 @@
     "name": "Jamba Juice",
     "address": "2514 Bancroft Way, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "juice"
     ],
@@ -1471,7 +1471,7 @@
     "name": "Jasmine Thai",
     "address": "1805 Euclid Ave, Berkeley, CA",
     "sourceDate": "2018-12-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -1482,7 +1482,7 @@
     "name": "Jayakarta Restaurant",
     "address": "2026 University Ave, Berkeley, CA",
     "sourceDate": "2019-02-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1493,7 +1493,7 @@
     "name": "Jerusalem Organic Kitchen",
     "address": "1897 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1504,7 +1504,7 @@
     "name": "John'S Ice Cream",
     "address": "2204 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "ice cream"
     ],
@@ -1515,7 +1515,7 @@
     "name": "Johnston'S Market",
     "address": "2515 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-09-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1526,7 +1526,7 @@
     "name": "Jotmahal Palace Of Indian Cuisine",
     "address": "1543 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1537,7 +1537,7 @@
     "name": "Juice Appeal",
     "address": "150 Berkeley Sq, Berkeley, CA",
     "sourceDate": "2019-02-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "juice"
     ],
@@ -1548,7 +1548,7 @@
     "name": "K'S Coffee House",
     "address": "2002 Center St, Berkeley, CA",
     "sourceDate": "2018-09-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -1559,7 +1559,7 @@
     "name": "Kabana Restaurant 1025",
     "address": "1025 University Ave, Berkeley, CA",
     "sourceDate": "2018-09-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1570,7 +1570,7 @@
     "name": "Kaffa Ethiopian Cuisine",
     "address": "2987 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-10-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Ethiopian",
       "restaurant"
@@ -1582,7 +1582,7 @@
     "name": "Kamado Sushi",
     "address": "1400 1A Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -1593,7 +1593,7 @@
     "name": "Kathmandu Market & Deli",
     "address": "2521 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-11-13",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli",
       "market"
@@ -1605,7 +1605,7 @@
     "name": "Katsumi Sushi",
     "address": "2521 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-10-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -1616,7 +1616,7 @@
     "name": "Kiku Sushi",
     "address": "1316 Gilman St, Berkeley, CA",
     "sourceDate": "2018-10-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -1627,7 +1627,7 @@
     "name": "King Dong Restaurant",
     "address": "2429 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1638,7 +1638,7 @@
     "name": "King Tsin Restaurant",
     "address": "1699 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-08-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1649,7 +1649,7 @@
     "name": "Kingpin Donuts",
     "address": "2521 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "donuts"
     ],
@@ -1660,7 +1660,7 @@
     "name": "Kirala Restaurant",
     "address": "2100 Ward St, Berkeley, CA",
     "sourceDate": "2018-12-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1671,7 +1671,7 @@
     "name": "Kirin Restaurant",
     "address": "1767 Solano Ave, Berkeley, CA",
     "sourceDate": "2019-01-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1682,7 +1682,7 @@
     "name": "Koja Kitchen",
     "address": "2395 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-12-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1693,7 +1693,7 @@
     "name": "La Mission Mexican Grill",
     "address": "1255 University Ave, Berkeley, CA",
     "sourceDate": "2018-07-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -1705,7 +1705,7 @@
     "name": "La Val'S Pizza",
     "address": "1834 40 Euclid Ave, Berkeley, CA",
     "sourceDate": "2018-12-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1716,7 +1716,7 @@
     "name": "Lanesplitter Pub",
     "address": "2033 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-09-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pub"
     ],
@@ -1727,7 +1727,7 @@
     "name": "Lavender Bakery & Cafe",
     "address": "1820 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery",
       "cafe"
@@ -1739,7 +1739,7 @@
     "name": "Lilly Thai Kitchen",
     "address": "1453 Dwight Way, Berkeley, CA",
     "sourceDate": "2018-12-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -1751,7 +1751,7 @@
     "name": "Lilly'S Restaurant",
     "address": "1580 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1762,7 +1762,7 @@
     "name": "Little Caesar'S Pizza",
     "address": "1109 University Ave, Berkeley, CA",
     "sourceDate": "2018-09-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1773,7 +1773,7 @@
     "name": "Little Lotus House Restaurant",
     "address": "2517-A Durant Ave, Berkeley, CA",
     "sourceDate": "2018-11-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1784,7 +1784,7 @@
     "name": "Little Plearn Thai Kitchen",
     "address": "2283 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -1796,7 +1796,7 @@
     "name": "Lox, Stock And Bagel",
     "address": "2043 Allston Wy, Berkeley, CA",
     "sourceDate": "2018-10-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bagels"
     ],
@@ -1807,7 +1807,7 @@
     "name": "Lunch Box Cafe",
     "address": "729 Heinz Ave, Berkeley, CA",
     "sourceDate": "2018-11-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1818,7 +1818,7 @@
     "name": "Lush Gelato",
     "address": "1511-C Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "ice cream"
     ],
@@ -1829,7 +1829,7 @@
     "name": "M And H Market",
     "address": "3198 Adeline St, Berkeley, CA",
     "sourceDate": "2018-12-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1840,7 +1840,7 @@
     "name": "Main Street Pizza Llc Dba Venus",
     "address": "1889 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1851,7 +1851,7 @@
     "name": "Mandarin House Restaurant",
     "address": "2519-D Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1862,7 +1862,7 @@
     "name": "Manhattan Bagel",
     "address": "1789 Fourth St, Berkeley, CA",
     "sourceDate": "2018-09-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bagels"
     ],
@@ -1873,7 +1873,7 @@
     "name": "Marin Pizza",
     "address": "1313 9Th St, Berkeley, CA",
     "sourceDate": "2018-12-13",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -1884,7 +1884,7 @@
     "name": "Market Hall Foods",
     "address": "1786 Fourth St, Berkeley, CA",
     "sourceDate": "2018-09-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1895,7 +1895,7 @@
     "name": "Mehak Indian Cuisine",
     "address": "2449 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-09-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1906,7 +1906,7 @@
     "name": "Mi Ranchito Bayside Market",
     "address": "2032 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-10-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1917,7 +1917,7 @@
     "name": "Middle East Market",
     "address": "2054 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-12-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1928,7 +1928,7 @@
     "name": "Mint Leaf Vietnamese Restaurant",
     "address": "2865 7Th St, Berkeley, CA",
     "sourceDate": "2018-11-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -1939,7 +1939,7 @@
     "name": "Missouri Lounge & Cafe",
     "address": "2600 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1950,7 +1950,7 @@
     "name": "Mo'Joe Cafe",
     "address": "2517 Sacramento St, Berkeley, CA",
     "sourceDate": "2019-01-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -1961,7 +1961,7 @@
     "name": "Modern Coffee",
     "address": "2025 Center St, Berkeley, CA",
     "sourceDate": "2018-12-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -1972,7 +1972,7 @@
     "name": "Monte Cristo Taqueria",
     "address": "1446 University Ave, Berkeley, CA",
     "sourceDate": "2018-09-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -1983,7 +1983,7 @@
     "name": "Monterey Fish Market",
     "address": "1582 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -1994,7 +1994,7 @@
     "name": "Monterey Market",
     "address": "1550 Hopkins St, Berkeley, CA",
     "sourceDate": "2019-01-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2005,7 +2005,7 @@
     "name": "Morell'S Bread",
     "address": "2701 8Th St, Berkeley, CA",
     "sourceDate": "2018-11-07",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -2016,7 +2016,7 @@
     "name": "Mountain Mike'S Pizza",
     "address": "1746 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2027,7 +2027,7 @@
     "name": "Mountain Mike'S Pizza",
     "address": "1610 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-09-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2038,7 +2038,7 @@
     "name": "Musashi Corp. C/O Tokyo Fish Market",
     "address": "1222 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-04-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2049,7 +2049,7 @@
     "name": "Musical Offering Cafe Shop",
     "address": "2430 Bancroft Wy, Berkeley, CA",
     "sourceDate": "2019-01-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2075,7 +2075,7 @@
     "name": "Nabolom Bakery",
     "address": "2708 Russell St, Berkeley, CA",
     "sourceDate": "2018-11-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -2086,7 +2086,7 @@
     "name": "Namaste Madras Indian Cuisine",
     "address": "2323 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2097,7 +2097,7 @@
     "name": "Nanayiro Restaurant",
     "address": "2399 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2108,7 +2108,7 @@
     "name": "Nash Cafe",
     "address": "2047 University Ave, Berkeley, CA",
     "sourceDate": "2018-07-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2119,7 +2119,7 @@
     "name": "Neighbors Market",
     "address": "1343 M L King Jr Way, Berkeley, CA",
     "sourceDate": "2018-12-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2130,7 +2130,7 @@
     "name": "Nina'S Cafe",
     "address": "2703 Seventh St, Berkeley, CA",
     "sourceDate": "2018-10-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2141,7 +2141,7 @@
     "name": "Noah'S Bagels/Sol",
     "address": "1883 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bagels"
     ],
@@ -2152,7 +2152,7 @@
     "name": "Nomad Tibetan Restaurant",
     "address": "1593 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-07-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2163,7 +2163,7 @@
     "name": "Northside Cafe",
     "address": "1878 Euclid Ave, Berkeley, CA",
     "sourceDate": "2019-01-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2174,7 +2174,7 @@
     "name": "Nuha Cafe",
     "address": "2115 Milvia St, Berkeley, CA",
     "sourceDate": "2018-08-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2185,7 +2185,7 @@
     "name": "Oasis Grill",
     "address": "2114 Center St, Berkeley, CA",
     "sourceDate": "2019-01-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2196,7 +2196,7 @@
     "name": "Ocean View Market",
     "address": "1468 Sixth St, Berkeley, CA",
     "sourceDate": "2018-12-27",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2207,7 +2207,7 @@
     "name": "Palm Acai Cafe",
     "address": "2979 College Ave, Berkeley, CA",
     "sourceDate": "2018-10-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2218,7 +2218,7 @@
     "name": "Pancho'S Mexican Restaurant",
     "address": "2521-B Durant Ave, Berkeley, CA",
     "sourceDate": "2018-06-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Mexican",
       "restaurant"
@@ -2241,7 +2241,7 @@
     "name": "Papa John Pizza",
     "address": "2222 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-01-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2252,7 +2252,7 @@
     "name": "Pappy'S Grill & Sports Bar",
     "address": "2367 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-09-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2263,7 +2263,7 @@
     "name": "Party Sushi",
     "address": "1776 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -2274,7 +2274,7 @@
     "name": "Peet'S Coffee & Tea/2257Shat",
     "address": "2257 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-01-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2286,7 +2286,7 @@
     "name": "Peet'S Coffee & Tea/4Th",
     "address": "1776 Fourth St, Berkeley, CA",
     "sourceDate": "2018-09-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2298,7 +2298,7 @@
     "name": "Peet'S Coffee & Tea/Col",
     "address": "3200 College Ave, Berkeley, CA",
     "sourceDate": "2018-12-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2310,7 +2310,7 @@
     "name": "Peet'S Coffee & Tea/Dom",
     "address": "2916 Domingo Ave, Berkeley, CA",
     "sourceDate": "2018-08-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2322,7 +2322,7 @@
     "name": "Peet'S Coffee & Tea/Sol",
     "address": "1825 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2334,7 +2334,7 @@
     "name": "Peet'S Coffee & Tea/Tel",
     "address": "2501 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2346,7 +2346,7 @@
     "name": "Peet'S Coffee & Tea/Vine",
     "address": "2124 Vine St, Berkeley, CA",
     "sourceDate": "2018-12-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee",
       "tea"
@@ -2358,7 +2358,7 @@
     "name": "People'S Cafe",
     "address": "61 Shattuck Sq, Berkeley, CA",
     "sourceDate": "2019-01-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2369,7 +2369,7 @@
     "name": "Philz Coffee",
     "address": "1313 9Th St, Berkeley, CA",
     "sourceDate": "2018-07-30",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2380,7 +2380,7 @@
     "name": "Philz Coffee Inc.",
     "address": "1600 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-05-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2391,7 +2391,7 @@
     "name": "Pho Vietnamese Restaurant",
     "address": "2501 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2402,7 +2402,7 @@
     "name": "Pipeline Cafe",
     "address": "2131 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-02-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2413,7 +2413,7 @@
     "name": "Plearn Thai Restaurant",
     "address": "1923 University Ave, Berkeley, CA",
     "sourceDate": "2018-07-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -2425,7 +2425,7 @@
     "name": "Priya So. & No. Indian Cuisine",
     "address": "2072 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-12-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2436,7 +2436,7 @@
     "name": "Project Juice",
     "address": "1911 4Th St, Berkeley, CA",
     "sourceDate": "2018-09-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "juice"
     ],
@@ -2447,7 +2447,7 @@
     "name": "Quince Cafe & Grill",
     "address": "2228 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe",
       "restaurant"
@@ -2459,7 +2459,7 @@
     "name": "Racha Cafe Inc.",
     "address": "2516 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-02-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2470,7 +2470,7 @@
     "name": "Rainbow Donut",
     "address": "2025 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-12-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "donuts"
     ],
@@ -2481,7 +2481,7 @@
     "name": "Razan Organic Kitchen",
     "address": "2119 Kittredge St, Berkeley, CA",
     "sourceDate": "2018-12-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2492,7 +2492,7 @@
     "name": "Red Tomato Pizza House",
     "address": "2017 University Ave, Berkeley, CA",
     "sourceDate": "2018-07-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2503,7 +2503,7 @@
     "name": "Reveille Coffee Co.",
     "address": "760 Hearst Ave, Berkeley, CA",
     "sourceDate": "2018-08-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2514,7 +2514,7 @@
     "name": "Revival Bar & Kitchen",
     "address": "2102 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2525,7 +2525,7 @@
     "name": "Rivoli Restaurant",
     "address": "1539 Solano Ave, Berkeley, CA",
     "sourceDate": "2019-01-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2536,7 +2536,7 @@
     "name": "Romeo'S Coffee",
     "address": "2499 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-11-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2547,7 +2547,7 @@
     "name": "Sacramento Market",
     "address": "2974 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-10-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2558,7 +2558,7 @@
     "name": "Samer'S Market & Deli",
     "address": "2312 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli",
       "market"
@@ -2570,7 +2570,7 @@
     "name": "Sanctuary Bistro",
     "address": "1019 Camelia St, Berkeley, CA",
     "sourceDate": "2018-06-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2581,7 +2581,7 @@
     "name": "Sandwich Zone",
     "address": "2117 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sandwiches"
     ],
@@ -2592,7 +2592,7 @@
     "name": "Sargun Indian Cuisine",
     "address": "3211 College Ave, Berkeley, CA",
     "sourceDate": "2019-01-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2603,7 +2603,7 @@
     "name": "Saturn Cafe",
     "address": "2175 Allston Wy, Berkeley, CA",
     "sourceDate": "2019-01-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -2614,7 +2614,7 @@
     "name": "Saul'S Restaurant",
     "address": "1475 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2625,7 +2625,7 @@
     "name": "Sconehenge Bakery Cafe",
     "address": "2787 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-11-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery",
       "cafe"
@@ -2637,7 +2637,7 @@
     "name": "Seabreeze Market & Deli",
     "address": "598 University Ave, Berkeley, CA",
     "sourceDate": "2018-11-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli",
       "market"
@@ -2649,7 +2649,7 @@
     "name": "Seismic Coffee",
     "address": "2160 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-11-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2660,7 +2660,7 @@
     "name": "Seniore'S Pizza",
     "address": "2518-B Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2671,7 +2671,7 @@
     "name": "Sens Hotel Cafe & Bistro",
     "address": "1540 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe",
       "restaurant"
@@ -2683,7 +2683,7 @@
     "name": "Shattuck Market",
     "address": "2441 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-01-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -2694,7 +2694,7 @@
     "name": "Shengkee Bakery",
     "address": "2307 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-12-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -2705,7 +2705,7 @@
     "name": "Sliver Pizzeria",
     "address": "2468 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2716,7 +2716,7 @@
     "name": "Sober,Inc.Dba No. Beach Pizza",
     "address": "1598 University Ave, Berkeley, CA",
     "sourceDate": "2018-11-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -2727,7 +2727,7 @@
     "name": "Sodoi Coffee Tasting House",
     "address": "2438 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-02-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2738,7 +2738,7 @@
     "name": "Souvenir Coffee",
     "address": "3084 Claremont Ave, Berkeley, CA",
     "sourceDate": "2018-10-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2749,7 +2749,7 @@
     "name": "Starbucks @ Safeway #691",
     "address": "1444 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-19",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2760,7 +2760,7 @@
     "name": "Starbucks Coffee #5406",
     "address": "2224 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2771,7 +2771,7 @@
     "name": "Starbucks Coffee #570",
     "address": "1799 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2782,7 +2782,7 @@
     "name": "Starbucks Coffee #9217",
     "address": "2128 Oxford St, Berkeley, CA",
     "sourceDate": "2018-11-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -2793,7 +2793,7 @@
     "name": "Steve'S Korean Bar-B-Q",
     "address": "2521 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Korean"
     ],
@@ -2804,7 +2804,7 @@
     "name": "Subway Restaurant",
     "address": "1615 Solano Ave, Berkeley, CA",
     "sourceDate": "2019-01-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2815,7 +2815,7 @@
     "name": "Subway Sandwiches",
     "address": "92 Shattuck Sq, Berkeley, CA",
     "sourceDate": "2019-01-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sandwiches"
     ],
@@ -2826,7 +2826,7 @@
     "name": "Summer Kitchen",
     "address": "2944 College Ave, Berkeley, CA",
     "sourceDate": "2018-12-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2837,7 +2837,7 @@
     "name": "Sunrise Deli",
     "address": "2456 Bancroft Way, Berkeley, CA",
     "sourceDate": "2018-11-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli"
     ],
@@ -2848,7 +2848,7 @@
     "name": "Super Duper Burger",
     "address": "2355 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-01-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "burgers"
     ],
@@ -2859,7 +2859,7 @@
     "name": "Super Super Restaurant",
     "address": "1428 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2870,7 +2870,7 @@
     "name": "Sushi 29",
     "address": "1647 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-06-01",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -2881,7 +2881,7 @@
     "name": "Sushi California",
     "address": "2033 M L King Jr Wy, Berkeley, CA",
     "sourceDate": "2018-08-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -2892,7 +2892,7 @@
     "name": "Sushi Secrets",
     "address": "2110 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-02",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -2903,7 +2903,7 @@
     "name": "Sweet Adeline Bakery",
     "address": "3350 Adeline St, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -2914,7 +2914,7 @@
     "name": "Sweet Basil Thai",
     "address": "1736 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai"
     ],
@@ -2925,7 +2925,7 @@
     "name": "Sweet Heart Cafe & Tea",
     "address": "2523 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-02-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe",
       "tea"
@@ -2937,7 +2937,7 @@
     "name": "Taco Bell Cantina",
     "address": "2528 Durant Ave, Berkeley, CA",
     "sourceDate": "2019-01-24",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -2948,7 +2948,7 @@
     "name": "Tacos Sinaloa",
     "address": "2384 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -2959,7 +2959,7 @@
     "name": "Tai-San Restaurant",
     "address": "2811 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-01-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -2970,7 +2970,7 @@
     "name": "Tako Sushi",
     "address": "2379 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-12-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "sushi"
     ],
@@ -2981,7 +2981,7 @@
     "name": "Tamon Tea",
     "address": "2055-A Center St, Berkeley, CA",
     "sourceDate": "2019-01-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -2992,7 +2992,7 @@
     "name": "Taqueria La Familia",
     "address": "2971 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-01-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -3003,7 +3003,7 @@
     "name": "Taqueria Talavera",
     "address": "1561 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tacos"
     ],
@@ -3014,7 +3014,7 @@
     "name": "Tara'S Organic Ice Cream",
     "address": "3173 College Ave, Berkeley, CA",
     "sourceDate": "2018-08-08",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "ice cream"
     ],
@@ -3025,7 +3025,7 @@
     "name": "Tea 1 Llc Dba Tea 1",
     "address": "2380 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-09-25",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -3036,7 +3036,7 @@
     "name": "Tea Fragrance House",
     "address": "1301 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-09-12",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -3047,7 +3047,7 @@
     "name": "Telegraph Market & Deli",
     "address": "2552 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-01-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli",
       "market"
@@ -3059,7 +3059,7 @@
     "name": "Thai Basil Cuisine Of Thailand",
     "address": "2519-F Durant Ave, Berkeley, CA",
     "sourceDate": "2018-12-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -3071,7 +3071,7 @@
     "name": "Thai Delight Cuisine Co. Ltd",
     "address": "1700 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-13",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "restaurant"
@@ -3083,7 +3083,7 @@
     "name": "Thai Noodle Ii",
     "address": "2426 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2019-01-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "noodles"
@@ -3095,7 +3095,7 @@
     "name": "The Acme Bread Co.",
     "address": "1601 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -3106,7 +3106,7 @@
     "name": "The Cheese Board Pizza",
     "address": "1512 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -3117,7 +3117,7 @@
     "name": "The Homemade Cafe",
     "address": "2454 Sacramento St, Berkeley, CA",
     "sourceDate": "2018-12-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3128,7 +3128,7 @@
     "name": "The Jazz Cafe",
     "address": "2087 Addison St, Berkeley, CA",
     "sourceDate": "2018-09-18",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3139,7 +3139,7 @@
     "name": "The Juice Bar Collective",
     "address": "2114 Vine St, Berkeley, CA",
     "sourceDate": "2019-01-30",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "juice"
     ],
@@ -3150,7 +3150,7 @@
     "name": "The Noodle",
     "address": "1936 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-09-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "noodles"
     ],
@@ -3175,7 +3175,7 @@
     "name": "The Sunny Side Cafe",
     "address": "2136 Oxford St, Berkeley, CA",
     "sourceDate": "2019-01-10",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3186,7 +3186,7 @@
     "name": "Third Culture Bakery",
     "address": "2701 8Th St, Berkeley, CA",
     "sourceDate": "2019-01-17",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "bakery"
     ],
@@ -3197,7 +3197,7 @@
     "name": "Three Twins Ice Cream",
     "address": "1809-A 4Th St, Berkeley, CA",
     "sourceDate": "2018-09-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "ice cream"
     ],
@@ -3208,7 +3208,7 @@
     "name": "Timeless Coffee",
     "address": "2935 College Ave, Berkeley, CA",
     "sourceDate": "2018-12-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "coffee"
     ],
@@ -3219,7 +3219,7 @@
     "name": "Tip Top Liquors & Deli  1099/1615",
     "address": "3012 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-11-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "deli"
     ],
@@ -3230,7 +3230,7 @@
     "name": "Tivoli Cafe",
     "address": "2554 Bancroft Way, Berkeley, CA",
     "sourceDate": "2018-08-29",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3241,7 +3241,7 @@
     "name": "Tokyo Fish Market",
     "address": "1220 San Pablo Ave, Berkeley, CA",
     "sourceDate": "2018-10-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -3252,7 +3252,7 @@
     "name": "Tomate Cafe",
     "address": "2265 Fifth St, Berkeley, CA",
     "sourceDate": "2018-11-14",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3263,7 +3263,7 @@
     "name": "Toss Noodle Bar",
     "address": "2272 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-01-22",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "noodles"
     ],
@@ -3274,7 +3274,7 @@
     "name": "Triple Rock Brewery",
     "address": "1920 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-08-28",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pub"
     ],
@@ -3285,7 +3285,7 @@
     "name": "Tuk Tuk Thai Cafe",
     "address": "2468 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2019-02-21",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "Thai",
       "cafe"
@@ -3297,7 +3297,7 @@
     "name": "Turkish Kitchen Inc.",
     "address": "1984 Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-09-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -3308,7 +3308,7 @@
     "name": "U Cafe",
     "address": "2550 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-08-20",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3319,7 +3319,7 @@
     "name": "Vanessa'S Bistro",
     "address": "1715 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-10-15",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -3348,7 +3348,7 @@
     "name": "Veggie Grill",
     "address": "48 Shattuck Sq, Berkeley, CA",
     "sourceDate": "2019-01-03",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "restaurant"
     ],
@@ -3359,7 +3359,7 @@
     "name": "Victory Point Cafe",
     "address": "1797-A Shattuck Ave, Berkeley, CA",
     "sourceDate": "2018-10-11",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3370,7 +3370,7 @@
     "name": "Vik'S Market, Llc",
     "address": "2380 Fourth St, Berkeley, CA",
     "sourceDate": "2018-12-05",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -3381,7 +3381,7 @@
     "name": "West Coast Pizza",
     "address": "1706 University Ave, Berkeley, CA",
     "sourceDate": "2018-10-04",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -3392,7 +3392,7 @@
     "name": "Westside Organic Cafe",
     "address": "2570 9Th St, Berkeley, CA",
     "sourceDate": "2018-12-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3403,7 +3403,7 @@
     "name": "Whole Foods Market",
     "address": "3000 Telegraph Ave, Berkeley, CA",
     "sourceDate": "2018-10-16",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -3414,7 +3414,7 @@
     "name": "Whole Foods Market #10530",
     "address": "1025 Gilman St, Berkeley, CA",
     "sourceDate": "2018-10-23",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "market"
     ],
@@ -3425,7 +3425,7 @@
     "name": "Yalis Oxford Street Cafe",
     "address": "1920 Oxford St, Berkeley, CA",
     "sourceDate": "2018-10-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],
@@ -3436,7 +3436,7 @@
     "name": "Yifang Taiwan Fruit Tea",
     "address": "2516 Bancroft Way, Berkeley, CA",
     "sourceDate": "2018-10-26",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "tea"
     ],
@@ -3447,7 +3447,7 @@
     "name": "Yogurt Park Inc.",
     "address": "2433 Durant Ave, Berkeley, CA",
     "sourceDate": "2018-10-09",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "frozen yogurt"
     ],
@@ -3458,7 +3458,7 @@
     "name": "Zachary'S Chicago Pizza",
     "address": "1853 Solano Ave, Berkeley, CA",
     "sourceDate": "2018-12-06",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "pizza"
     ],
@@ -3469,7 +3469,7 @@
     "name": "Zing Cafe",
     "address": "3051 Adeline St, Berkeley, CA",
     "sourceDate": "2018-10-25",
-    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv",
+    "sourceUrl": "https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv",
     "categories": [
       "cafe"
     ],

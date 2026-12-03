@@ -17,3 +17,11 @@ test('catalog search does not imply unverified hours, price, or suitability', ()
     assert.deepEqual(searchCatalog(question, catalog).recommendations, []);
   }
 });
+
+test('existing Firestore links point to the same verified revision as the current catalog', async () => {
+  const { sourceLink } = await import('../src/source-link.ts');
+  const oldSource = 'https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv';
+  const yogurtPark = catalog.find(({ name }) => /Yogurt Park/i.test(name));
+  assert.equal(sourceLink(oldSource), yogurtPark.sourceUrl);
+  assert.equal(sourceLink(yogurtPark.sourceUrl), yogurtPark.sourceUrl);
+});

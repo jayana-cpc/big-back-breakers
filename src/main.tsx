@@ -1,3 +1,4 @@
+import { sourceLink } from './source-link';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import { ask, type Message, type Recommendation } from './chat';
@@ -10,16 +11,6 @@ const examples = [
 ];
 type Turn = { question: string; reply: string; recommendations: Recommendation[] };
 const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
-
-function sourceLink(value?: string) {
-  try {
-    if (!value) return undefined;
-    const url = new URL(value);
-    return url.protocol === 'https:' ? url.href : undefined;
-  } catch {
-    return undefined;
-  }
-}
 
 function Restaurant({ restaurant }: { restaurant: Recommendation }) {
   const source = sourceLink(restaurant.sourceUrl);

@@ -55,3 +55,11 @@ test('an archived venue can be returned without an invented menu item', () => {
   assert.equal(groundReply(result, [venue]).recommendations[0].item, null);
   assert.equal(groundReply({ ...result, maxPriceCents: 999 }, [venue]).recommendations.length, 0);
 });
+
+test('street addresses come from the catalog card, outside the model response', () => {
+  const record = { id: 'yogurt-park', name: 'Yogurt Park', address: '2433 Durant Ave, Berkeley, CA', menu: [] };
+  const request = requestFor([{ role: 'user', content: 'Where is Yogurt Park?' }], [record]);
+  assert.equal(JSON.parse(request.input).catalog[0].address, undefined);
+  const result = groundReply({ reply: 'See the address on the card.', picks: [pick(record.id, -1)] }, [record]);
+  assert.equal(result.recommendations[0].address, record.address);
+});

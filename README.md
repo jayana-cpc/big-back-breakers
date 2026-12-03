@@ -49,7 +49,7 @@ The key stays server-side. The app sends the recent chat and catalog to OpenAI f
 
 ## Import the Berkeley listings
 
-The included `catalog/berkeley.json` contains 311 Berkeley listings. The two sources are a [May 2026 directory sample](https://github.com/Beamstation-Datasets/all-restaurants-in-berkeley-california-us-sample-440696) and a [historical Berkeley restaurant inspection export](https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv). Archived categories come from words in business names. The file makes no claims about current hours, menu items, or prices.
+The included `catalog/berkeley.json` contains 311 Berkeley listings. The two sources are a [May 2026 directory sample](https://github.com/Beamstation-Datasets/all-restaurants-in-berkeley-california-us-sample-440696) and a [historical Berkeley restaurant inspection export](https://github.com/ninopierre/berkeley-restaurant-inspections/blob/1ed9f7da0a1832a330c7960c913641949d1b643d/Restaurant_Inspections.csv). Archived categories come from words in business names. The file makes no claims about current hours, menu items, or prices.
 
 From the repository root, with the Google Cloud CLI installed, sign in to Application Default Credentials using an account with write access to Firestore:
 
