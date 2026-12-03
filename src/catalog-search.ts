@@ -6,9 +6,36 @@ function normalize(text: string) {
   return text.toLowerCase().replace(/\bfro[ -]?yo\b/g, 'frozen yogurt').replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-export function searchCatalog(question: string, catalog: Listing[]) {
+export const catalogPrompts = [
+  'Where can I get froyo?',
+  'Find pizza in Berkeley',
+  'Where can I get sushi?',
+];
+
+export function isSpicyBudgetSearch(question: string) {
+  return /\bspicy\b/i.test(question) && /\$\s*\d|\b(cheap|budget|affordable)\b/i.test(question) &&
+    !/\b(no|not|without|avoid|allerg\w*|vegan|gluten|vegetarian|halal|kosher|open|hours)\b/i.test(question);
+}
+
+export function spicyBudgetLeads(question: string, catalog: Listing[]) {
+  if (!isSpicyBudgetSearch(question)) return null;
+  const leads = [
+    ['berkeley-0dc563c8b7', 'Thai restaurant'],
+    ['berkeley-293a571cec', 'Taco restaurant'],
+  ];
+  const recommendations = leads.flatMap(([id, category]) => {
+    const listing = catalog.find((entry) => entry.id === id);
+    return listing ? [{ ...listing, categories: [category], item: null }] : [];
+  });
+  return {
+    reply: 'I don’t have menu prices or spice levels for these places. Here are two Berkeley leads to check. Use “Find on Maps” to look up their current menus before going.',
+    recommendations,
+  };
+}
+
+export function searchCatalog(question: string, catalog: Listing[], aiUnavailable = true) {
   const query = normalize(question);
-  const prefix = 'AI chat is temporarily unavailable. ';
+  const prefix = aiUnavailable ? 'AI chat is temporarily unavailable. ' : '';
   if (/\$|\b(open|closed|hours|now|under|budget|cheap|cheaper|affordable|dollars|cents|prices?|cost|allerg\w*|gluten|vegan|vegetarian|halal|kosher|group|reservations?|accessible|distance|walk|nearby|spicy|without|except|avoid)\b/i.test(question)) {
     return { reply: prefix + 'Catalog search can match food categories, but it can’t verify that requirement. Try a cuisine or food name like sushi, pizza, or froyo.', recommendations: [] };
   }

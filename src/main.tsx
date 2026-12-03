@@ -1,19 +1,17 @@
 import { sourceLink } from './source-link';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ask, type Message, type Recommendation } from './chat';
+import { catalogPrompts } from './catalog-search';
+import { ask, browseCatalog, type Message, type Recommendation } from './chat';
 import './style.css';
 
-const examples = [
-  'Where can I get froyo?',
-  'Find me two spicy options under $10',
-  'Where should I take a group for dinner?',
-];
 type Turn = { question: string; reply: string; recommendations: Recommendation[] };
 const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 
 function Restaurant({ restaurant }: { restaurant: Recommendation }) {
   const source = sourceLink(restaurant.sourceUrl);
+  const mapQuery = encodeURIComponent([restaurant.name, restaurant.address ?? 'Berkeley, CA'].join(' '));
+  const maps = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
   return (
     <article className="restaurant">
       {restaurant.neighborhood && <div className="neighborhood">{restaurant.neighborhood}</div>}
@@ -26,6 +24,7 @@ function Restaurant({ restaurant }: { restaurant: Recommendation }) {
       {(restaurant.item?.tags ?? restaurant.categories)?.length ? <p className="tags">{(restaurant.item?.tags ?? restaurant.categories)?.join(' · ')}</p> : null}
       {restaurant.verifiedOn && <p className="tags">Menu checked {restaurant.verifiedOn}</p>}
       {restaurant.sourceDate && <p className="tags">Listing dated {restaurant.sourceDate}. Confirm before visiting.</p>}
+      <p><a href={maps} target="_blank" rel="noreferrer">Find on Maps ↗</a></p>
       {source && <a href={source} target="_blank" rel="noreferrer">{restaurant.sourceDate ? 'Listing source' : 'Menu source'} ↗</a>}
     </article>
   );
@@ -43,7 +42,7 @@ function App() {
     if (turns.length || pending || error) end.current?.scrollIntoView({ block: 'nearest' });
   }, [turns, pending, error]);
 
-  async function send(input: string) {
+  async function send(input: string, catalogOnly = false) {
     const question = input.trim();
     if (!question || busy.current) return;
     busy.current = true;
@@ -56,7 +55,9 @@ function App() {
     ]);
 
     try {
-      const result = await ask([...history, { role: 'user', content: question }]);
+      const result = catalogOnly
+        ? await browseCatalog(question)
+        : await ask([...history, { role: 'user', content: question }]);
       setTurns([...turns, { question, ...result }]);
     } catch (failure) {
       const code = (failure as { code?: string })?.code;
@@ -91,8 +92,8 @@ function App() {
       <section className="chat" aria-label="Restaurant chat">
         {turns.length === 0 && !pending && (
           <div className="examples">
-            {examples.map((example) => (
-              <button type="button" key={example} onClick={() => void send(example)}>{example} <span aria-hidden="true">↗</span></button>
+            {catalogPrompts.map((example) => (
+              <button type="button" key={example} onClick={() => void send(example, true)}>{example} <span aria-hidden="true">↗</span></button>
             ))}
           </div>
         )}

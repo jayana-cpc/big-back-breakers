@@ -25,3 +25,23 @@ test('existing Firestore links point to the same verified revision as the curren
   assert.equal(sourceLink(oldSource), yogurtPark.sourceUrl);
   assert.equal(sourceLink(yogurtPark.sourceUrl), yogurtPark.sourceUrl);
 });
+
+test('each homepage prompt returns catalog cards', async () => {
+  const { catalogPrompts } = await import('../src/catalog-search.ts');
+  for (const prompt of catalogPrompts) {
+    const result = searchCatalog(prompt, catalog, false);
+    assert.ok(result.recommendations.length > 0, prompt);
+    assert.doesNotMatch(result.reply, /AI chat is temporarily unavailable/);
+  }
+});
+
+test('the former spicy budget prompt offers two explicitly unverified leads', async () => {
+  const { spicyBudgetLeads } = await import('../src/catalog-search.ts');
+  const result = spicyBudgetLeads('Find me two spicy options under $10', catalog);
+  assert.match(result.reply, /don’t have menu prices or spice levels/);
+  assert.deepEqual(result.recommendations.map(({ name, item }) => [name, item]), [
+    ['Imm Thai', null],
+    ['Tacos Sinaloa', null],
+  ]);
+  assert.equal(spicyBudgetLeads('No spicy dishes under $10', catalog), null);
+});
