@@ -1,4 +1,3 @@
-import Meals from './Meals';
 import { sourceLink } from './source-link';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
@@ -82,7 +81,7 @@ function App() {
     <main>
       <header className="masthead">
         <span className="brand">Big Back Breakers</span>
-        <a href="#recipes">Recipes &amp; meal plan</a>
+        <span>Berkeley, CA</span>
       </header>
 
       <section className="intro">
@@ -121,7 +120,6 @@ function App() {
         </form>
         <p className="note">Recommendations use a curated catalog. Menus and prices can change.</p>
       </section>
-      <Meals />
     </main>
   );
 }

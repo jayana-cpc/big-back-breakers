@@ -58,26 +58,3 @@ input { flex: 1; min-width: 0; padding: .75rem; border: 1px solid #aca996; borde
 .note { margin: .75rem 0 0; font-size: .8rem; color: #51584b; }
 .error { color: #9d3022; }
 :focus-visible { outline: 2px solid #a2402e; outline-offset: 3px; }
-
-.meal-tools { display: grid; gap: 1rem; margin-top: 1rem; }
-.meal-panel h2 { margin: 0; }
-.meal-panel p { max-width: 65ch; }
-.meal-form { display: grid; gap: .75rem; max-width: 38rem; }
-.meal-form label { display: grid; gap: .3rem; }
-.meal-form button { justify-self: start; }
-.meal-form textarea, .meal-panel select {
-  font: inherit;
-  color: inherit;
-  background: white;
-  border: 1px solid #aca996;
-  border-radius: 10px;
-  padding: .55rem;
-  min-width: 0;
-}
-.saved-recipe, .shopping-item { display: flex; align-items: baseline; gap: .7rem; margin-top: .75rem; }
-.shopping-item small { display: block; color: #51584b; }
-.plan-row { display: grid; grid-template-columns: 6.5rem 6.5rem minmax(0, 1fr); align-items: center; gap: .5rem; margin-top: .6rem; }
-@media (max-width: 480px) {
-  .plan-row { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
-  .plan-row strong { grid-column: 1 / -1; }
-}

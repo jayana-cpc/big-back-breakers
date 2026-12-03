@@ -3,8 +3,7 @@ import { getFirestore } from 'firebase-admin/firestore';
 import { error as logError } from 'firebase-functions/logger';
 import { defineSecret } from 'firebase-functions/params';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
-import OpenAI, { toFile } from 'openai';
-import { captionRequest, fetchRecipe, supportedRecipeUrl } from './recipe.js';
+import OpenAI from 'openai';
 import { groundReply, requestFor, validateMessages } from './recommend.js';
 
 initializeApp();
@@ -77,53 +76,4 @@ export const restaurantChat = onCall({
     });
     throw new HttpsError('unavailable', 'Chat received an incomplete answer. Try again shortly.');
   }
-});
-
-export const importRecipe = onCall({
-  region: 'us-central1',
-  cors: [/^http:\/\/localhost(?::\d+)?$/, 'https://jayana-cpc.github.io'],
-  secrets: [apiKey],
-  maxInstances: 3,
-  timeoutSeconds: 90,
-}, async ({ auth, data }) => {
-  if (!auth) throw new HttpsError('unauthenticated', 'Refresh to reconnect.');
-  const caption = typeof data?.caption === 'string' ? data.caption.trim() : '';
-  if (caption.length > 16000) throw new HttpsError('invalid-argument', 'Use a caption of up to 16,000 characters.');
-
-  const url = typeof data?.url === 'string' && supportedRecipeUrl(data.url);
-  if (url && !caption && !data?.audio) {
-    try {
-      const recipe = await fetchRecipe(url);
-      if (recipe) return recipe;
-    } catch {
-      // The publisher may deny automated access or have no recipe markup.
-    }
-  }
-
-  const audio = data?.audio;
-  if (!caption && !audio) {
-    throw new HttpsError('failed-precondition', 'No recipe ingredients were available from that link. Paste the caption or upload audio from the recipe.');
-  }
-  const formats = new Map([['audio/mpeg', 'mp3'], ['audio/mp4', 'm4a'], ['audio/wav', 'wav'], ['audio/webm', 'webm']]);
-  if (!caption && (typeof audio?.base64 !== 'string' || audio.base64.length > 8_000_000 || !formats.has(audio.type))) {
-    throw new HttpsError('invalid-argument', 'Use an MP3, M4A, WAV, or WebM audio file up to 6 MB.');
-  }
-
-  await reserveRequest();
-  try {
-    const client = new OpenAI({ apiKey: apiKey.value(), maxRetries: 0, timeout: 35000 });
-    let text = caption;
-    if (!text) {
-      const bytes = Buffer.from(audio.base64, 'base64');
-      const file = await toFile(bytes, `recipe.${formats.get(audio.type)}`, { type: audio.type });
-      text = (await client.audio.transcriptions.create({ file, model: 'gpt-4o-mini-transcribe' })).text.slice(0, 16000);
-    }
-    const result = await client.responses.create(captionRequest(text));
-    const recipe = JSON.parse(result.output_text);
-    if (recipe.ingredients.length) return recipe;
-  } catch (error) {
-    logError('Recipe extraction failed', { status: error?.status, code: error?.code, name: error?.name });
-    throw new HttpsError('unavailable', 'Recipe extraction is unavailable. You can enter ingredients and save the recipe below.');
-  }
-  throw new HttpsError('failed-precondition', 'No ingredients were identified. Enter the ingredients you want to save.');
 });

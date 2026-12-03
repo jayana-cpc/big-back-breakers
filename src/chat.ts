@@ -67,12 +67,3 @@ export async function ask(messages: Message[]) {
     return spicyBudgetLeads(question, catalog) ?? searchCatalog(question, catalog);
   }
 }
-
-type RecipeImportInput = { url: string; caption: string; audio?: { base64: string; type: string } };
-const importCall = httpsCallable<RecipeImportInput, { title: string; ingredients: string[] }>(functions, 'importRecipe', { timeout: 95000 });
-
-export async function extractRecipe(input: RecipeImportInput) {
-  await auth.authStateReady();
-  if (!auth.currentUser) await signInAnonymously(auth);
-  return (await importCall(input)).data;
-}
