@@ -9,8 +9,8 @@ if (!filename || (mode && mode !== '--apply')) {
 
 const records = JSON.parse(await readFile(filename, 'utf8'));
 const ids = new Set();
-if (!Array.isArray(records) || !records.length || records.length > 60) {
-  throw new Error('Expected an array of 1–60 restaurant records.');
+if (!Array.isArray(records) || !records.length || records.length > 500) {
+  throw new Error('Expected an array of 1–500 restaurant records.');
 }
 
 function hasText(value) {
@@ -22,10 +22,10 @@ for (const record of records) {
     throw new Error('Every restaurant needs a unique lowercase document ID.');
   }
   ids.add(record.id);
-  if (!hasText(record.name) || !hasText(record.neighborhood) ||
-      !/^\d{4}-\d{2}-\d{2}$/.test(record.verifiedOn) ||
+  if (!hasText(record.name) || !(hasText(record.address) || hasText(record.neighborhood)) ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(record.sourceDate ?? record.verifiedOn) ||
       !URL.canParse(record.sourceUrl) || new URL(record.sourceUrl).protocol !== 'https:' ||
-      !Array.isArray(record.menu) || !record.menu.length) {
+      !Array.isArray(record.menu)) {
     throw new Error(`Invalid source or restaurant details for ${record.id}.`);
   }
   for (const item of record.menu) {
@@ -44,10 +44,10 @@ if (mode !== '--apply') {
   const collection = db.collection('bbbRestaurants');
   let added = 0;
   await db.runTransaction(async (transaction) => {
-    const existing = await transaction.get(collection.limit(61));
+    const existing = await transaction.get(collection.limit(501));
     const missing = records.filter(({ id }) => !existing.docs.some((doc) => doc.id === id));
-    if (existing.size + missing.length > 60) {
-      throw new Error('The import would exceed the app’s 60-restaurant catalog limit.');
+    if (existing.size + missing.length > 500) {
+      throw new Error('The import would exceed the app’s 500-restaurant catalog limit.');
     }
     for (const { id, ...restaurant } of missing) {
       transaction.create(collection.doc(id), restaurant);

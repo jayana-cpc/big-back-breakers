@@ -36,7 +36,7 @@ export const restaurantChat = onCall({
 
   let snapshot;
   try {
-    snapshot = await db.collection('bbbRestaurants').limit(60).get();
+    snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes').limit(500).get();
   } catch {
     throw new HttpsError('unavailable', 'The restaurant catalog could not be loaded. Try again shortly.');
   }

@@ -48,3 +48,10 @@ test('a no-match answer can offer a change with no recommendation cards', () => 
   const output = { reply: 'Try a higher budget.', count: 3, picks: [] };
   assert.deepEqual(groundReply(output, catalog), { reply: output.reply, recommendations: [] });
 });
+
+test('an archived venue can be returned without an invented menu item', () => {
+  const venue = { id: 'froyo', name: 'Frozen Yogurt Shop', menu: [], sourceDate: '2019-01-01' };
+  const result = { reply: 'A historical listing. Confirm before visiting.', picks: [pick('froyo', -1)] };
+  assert.equal(groundReply(result, [venue]).recommendations[0].item, null);
+  assert.equal(groundReply({ ...result, maxPriceCents: 999 }, [venue]).recommendations.length, 0);
+});

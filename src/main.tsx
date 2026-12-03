@@ -27,13 +27,15 @@ function Restaurant({ restaurant }: { restaurant: Recommendation }) {
     <article className="restaurant">
       {restaurant.neighborhood && <div className="neighborhood">{restaurant.neighborhood}</div>}
       <h3>{restaurant.name}</h3>
-      <p>{restaurant.item.name}</p>
-      {typeof restaurant.item.priceCents === 'number' && (
+      {restaurant.address && <p>{restaurant.address}</p>}
+      {restaurant.item && <p>{restaurant.item.name}</p>}
+      {typeof restaurant.item?.priceCents === 'number' && (
         <p className="price">{currency.format(restaurant.item.priceCents / 100)}</p>
       )}
-      {!!restaurant.item.tags?.length && <p className="tags">{restaurant.item.tags.join(' · ')}</p>}
+      {(restaurant.item?.tags ?? restaurant.categories)?.length ? <p className="tags">{(restaurant.item?.tags ?? restaurant.categories)?.join(' · ')}</p> : null}
       {restaurant.verifiedOn && <p className="tags">Menu checked {restaurant.verifiedOn}</p>}
-      {source && <a href={source} target="_blank" rel="noreferrer">Menu source ↗</a>}
+      {restaurant.sourceDate && <p className="tags">Listing dated {restaurant.sourceDate}. Confirm before visiting.</p>}
+      {source && <a href={source} target="_blank" rel="noreferrer">{restaurant.sourceDate ? 'Listing source' : 'Menu source'} ↗</a>}
     </article>
   );
 }
@@ -59,7 +61,7 @@ function App() {
     setPending(question);
     const history: Message[] = turns.slice(-5).flatMap((turn) => [
       { role: 'user', content: turn.question },
-      { role: 'assistant', content: [turn.reply, ...turn.recommendations.map(({ name, item }) => `${name}: ${item.name}`)].join('\n').slice(0, 3000) },
+      { role: 'assistant', content: [turn.reply, ...turn.recommendations.map(({ name, item }) => item ? `${name}: ${item.name}` : name)].join('\n').slice(0, 3000) },
     ]);
 
     try {

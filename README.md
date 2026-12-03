@@ -36,7 +36,7 @@ firebase emulators:exec --only firestore --config firebase.emulator.json --proje
    | `menu` | array of maps | `[{ "name": "Spicy tofu", "tags": ["spicy", "vegetarian"], "priceCents": 950 }]` |
    | `notes` | string, optional | Source-supported details useful for picking a venue |
 
-   Keep the catalog at 60 restaurants or fewer for the first release. Omit prices or details you cannot verify. Test that the catalog includes meaningful coverage for the demo prompts.
+   The app can read up to 500 restaurants. Omit prices or details you cannot verify. Test that the catalog includes meaningful coverage for the demo prompts.
 3. Review the project's deployed Firestore rules. Merge the `bbbRestaurants` match from `catalog/emulator.rules` with the existing rules if public catalog reads are desired. The function reads with the Admin SDK. Check that other rules cannot grant browser writes to the catalog or client access to `bbbInternal`. That collection holds the daily request counter. The separate emulator rules file is for local verification and is excluded from Firebase deployment.
 4. With Firebase CLI access, store the OpenAI key in Secret Manager and deploy the function:
 
@@ -46,6 +46,21 @@ firebase emulators:exec --only firestore --config firebase.emulator.json --proje
    ```
 
 The key stays server-side. The app sends the recent chat and catalog to OpenAI for each reply and does not save conversation history in Firestore. The site uses anonymous Firebase sessions and a shared limit of 200 model requests per UTC day.
+
+## Import the Berkeley listings
+
+The included `catalog/berkeley.json` contains 311 Berkeley listings. The two sources are a [May 2026 directory sample](https://github.com/Beamstation-Datasets/all-restaurants-in-berkeley-california-us-sample-440696) and a [historical Berkeley restaurant inspection export](https://github.com/ninopierre/berkeley-restaurant-inspections/blob/a99ad4a6dd2fceaf2396010557df17b5c01e/Restaurant_Inspections.csv). Archived categories come from words in business names. The file makes no claims about current hours, menu items, or prices.
+
+From the repository root, with the Google Cloud CLI installed, sign in to Application Default Credentials using an account with write access to Firestore:
+
+```sh
+npm --prefix functions ci
+gcloud auth application-default login
+node functions/seed-catalog.js catalog/berkeley.json --apply
+npx firebase-tools deploy --only functions:restaurantChat --project crup-project
+```
+
+The importer skips existing document IDs. Omit `--apply` to validate the file locally. Deploy the updated function so it can read the larger catalog and recommend venue-level leads.
 
 ## Publish on GitHub Pages
 

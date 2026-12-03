@@ -27,9 +27,12 @@ export type Recommendation = {
   id: string;
   name: string;
   neighborhood?: string;
+  address?: string;
+  categories?: string[];
+  sourceDate?: string;
   sourceUrl?: string;
   verifiedOn?: string;
-  item: { name: string; priceCents?: number; tags?: string[] };
+  item: { name: string; priceCents?: number; tags?: string[] } | null;
 };
 type Response = { reply: string; recommendations: Recommendation[] };
 
