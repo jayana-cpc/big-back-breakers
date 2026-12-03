@@ -1,5 +1,6 @@
 import { initializeApp } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
+import { error as logError } from 'firebase-functions/logger';
 import { defineSecret } from 'firebase-functions/params';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
 import OpenAI from 'openai';
@@ -28,7 +29,7 @@ export const restaurantChat = onCall({
   secrets: [apiKey],
   maxInstances: 3,
   concurrency: 10,
-  timeoutSeconds: 45,
+  timeoutSeconds: 65,
 }, async ({ auth, data }) => {
   if (!auth) throw new HttpsError('unauthenticated', 'Refresh to reconnect to chat.');
   const messages = validateMessages(data?.messages);
@@ -37,7 +38,8 @@ export const restaurantChat = onCall({
   let snapshot;
   try {
     snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes').limit(500).get();
-  } catch {
+  } catch (error) {
+    logError('Restaurant catalog read failed', { code: error?.code });
     throw new HttpsError('unavailable', 'The restaurant catalog could not be loaded. Try again shortly.');
   }
   const catalog = snapshot.docs.map((doc) => ({ ...doc.data(), id: doc.id }))
@@ -47,11 +49,31 @@ export const restaurantChat = onCall({
   }
 
   await reserveRequest();
+  let response;
   try {
-    const openai = new OpenAI({ apiKey: apiKey.value(), maxRetries: 0, timeout: 30000 });
-    const response = await openai.responses.create(requestFor(messages, catalog));
+    const openai = new OpenAI({ apiKey: apiKey.value(), maxRetries: 0, timeout: 50000 });
+    response = await openai.responses.create(requestFor(messages, catalog));
+  } catch (error) {
+    logError('OpenAI request failed', {
+      status: error?.status,
+      code: error?.code,
+      name: error?.name,
+      requestId: error?.request_id,
+    });
+    if (error?.code === 'insufficient_quota') {
+      throw new HttpsError('unavailable', 'The AI provider quota is exhausted. The site owner needs to check API billing.');
+    }
+    throw new HttpsError('unavailable', 'The AI provider could not answer. Try again shortly.');
+  }
+
+  try {
     return groundReply(JSON.parse(response.output_text), catalog);
   } catch {
-    throw new HttpsError('unavailable', 'Chat is temporarily unavailable. Try again shortly.');
+    logError('OpenAI returned an unusable recommendation', {
+      status: response.status,
+      reason: response.incomplete_details?.reason,
+      responseId: response.id,
+    });
+    throw new HttpsError('unavailable', 'Chat received an incomplete answer. Try again shortly.');
   }
 });

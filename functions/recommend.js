@@ -40,7 +40,7 @@ export function requestFor(messages, catalog) {
     input: JSON.stringify({ messages, catalog: catalog.map(({ sourceUrl, ...facts }) => facts) }),
     text: { format },
     reasoning: { effort: 'minimal' },
-    max_output_tokens: 1200,
+    max_output_tokens: 2200,
     store: false,
   };
 }
