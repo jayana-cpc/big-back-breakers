@@ -1,3 +1,4 @@
+import { searchCatalog } from './catalog-search';
 import { initializeApp } from 'firebase/app';
 import { connectAuthEmulator, getAuth, signInAnonymously } from 'firebase/auth';
 import { connectFunctionsEmulator, getFunctions, httpsCallable } from 'firebase/functions';
@@ -41,5 +42,14 @@ const call = httpsCallable<{ messages: Message[] }, Response>(functions, 'restau
 export async function ask(messages: Message[]) {
   await auth.authStateReady();
   if (!auth.currentUser) await signInAnonymously(auth);
-  return (await call({ messages })).data;
+  try {
+    return (await call({ messages })).data;
+  } catch (error) {
+    const code = (error as { code?: string })?.code;
+    if (useEmulators || !['functions/unavailable', 'functions/resource-exhausted', 'functions/deadline-exceeded'].includes(code ?? '')) {
+      throw error;
+    }
+    const { default: catalog } = await import('../catalog/berkeley.json');
+    return searchCatalog(messages.at(-1)?.content ?? '', catalog);
+  }
 }

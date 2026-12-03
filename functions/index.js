@@ -60,7 +60,7 @@ export const restaurantChat = onCall({
       name: error?.name,
       requestId: error?.request_id,
     });
-    if (error?.code === 'insufficient_quota') {
+    if (['insufficient_quota', 'credit_balance_exhausted'].includes(error?.code)) {
       throw new HttpsError('unavailable', 'The AI provider quota is exhausted. The site owner needs to check API billing.');
     }
     throw new HttpsError('unavailable', 'The AI provider could not answer. Try again shortly.');
