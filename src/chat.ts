@@ -1,4 +1,5 @@
-import { isSpicyBudgetSearch, searchCatalog, spicyBudgetLeads } from './catalog-search';
+import { parseQuickQuestion, rankRestaurants, withPilotMenus, type Intent, type PickResult } from '../functions/rank.js';
+import { searchCatalog } from './catalog-search';
 import { initializeApp } from 'firebase/app';
 import { connectAuthEmulator, getAuth, signInAnonymously } from 'firebase/auth';
 import { connectFunctionsEmulator, getFunctions, httpsCallable } from 'firebase/functions';
@@ -33,7 +34,8 @@ export type Recommendation = {
   sourceDate?: string;
   sourceUrl?: string;
   verifiedOn?: string;
-  item: { name: string; priceCents?: number; tags?: string[] } | null;
+  reason?: string;
+  item: { id?: string; name: string; priceCents?: number; tags?: string[] } | null;
 };
 type Response = { reply: string; recommendations: Recommendation[] };
 
@@ -44,26 +46,48 @@ export async function browseCatalog(question: string) {
   return searchCatalog(question, catalog, false);
 }
 
-async function loadBudgetLeads(question: string) {
-  if (!isSpicyBudgetSearch(question)) return null;
-  const { default: catalog } = await import('../catalog/berkeley.json');
-  return spicyBudgetLeads(question, catalog);
-}
-
 export async function ask(messages: Message[]) {
   const question = messages.at(-1)?.content ?? '';
-  await auth.authStateReady();
-  if (!auth.currentUser) await signInAnonymously(auth);
+  const intent = messages.length === 1 ? parseQuickQuestion(question) : null;
+  if (intent) return pickRestaurant(intent);
   try {
+    await connectAnonymously();
     const { data } = await call({ messages });
-    if (data.recommendations.length || useEmulators) return data;
-    return (await loadBudgetLeads(question)) ?? data;
+    return data;
   } catch (error) {
     const code = (error as { code?: string })?.code;
     if (useEmulators || !['functions/unavailable', 'functions/resource-exhausted', 'functions/deadline-exceeded'].includes(code ?? '')) {
       throw error;
     }
     const { default: catalog } = await import('../catalog/berkeley.json');
-    return spicyBudgetLeads(question, catalog) ?? searchCatalog(question, catalog);
+    return searchCatalog(question, catalog);
+  }
+}
+
+let signIn: Promise<void> | undefined;
+
+function connectAnonymously() {
+  signIn ??= auth.authStateReady().then(async () => {
+    if (!auth.currentUser) await signInAnonymously(auth);
+  }).finally(() => { signIn = undefined; });
+  return signIn;
+}
+
+const callPick = httpsCallable<{ intent: Intent }, PickResult & { mode: Intent['mode']; requestId: string }>(
+  functions, 'restaurantPick', { timeout: 4000 },
+);
+
+export async function pickRestaurant(intent: Intent): Promise<PickResult> {
+  try {
+    await connectAnonymously();
+    return (await callPick({ intent })).data;
+  } catch (error) {
+    if (useEmulators) throw error;
+    const { default: catalog } = await import('../catalog/berkeley.json');
+    const result = rankRestaurants(withPilotMenus(catalog), intent);
+    return {
+      ...result,
+      reply: result.recommendations.length ? result.reply : `Using the saved catalog. ${result.reply}`,
+    };
   }
 }

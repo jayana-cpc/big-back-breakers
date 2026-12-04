@@ -1,0 +1,70 @@
+[
+  {
+    "id": "berkeley-0751f894f8",
+    "name": "The Cheese Board Pizza",
+    "address": "1512 Shattuck Ave, Berkeley, CA",
+    "categories": ["pizza"],
+    "sourceUrl": "https://cheeseboardcollective.coop/pizza/pizza-schedule/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {"id":"slice","name":"Slice of pizza","priceCents":325,"tags":["vegetarian","savory"]},
+      {"id":"half-pizza","name":"Half pizza","priceCents":1300,"tags":["vegetarian","savory"]},
+      {"id":"soft-serve","name":"Soft serve ice cream","priceCents":575,"tags":["sweet"]}
+    ]
+  },
+  {
+    "id": "berkeley-8aaade5e41",
+    "name": "Angeline’s Louisiana Kitchen",
+    "address": "2261 Shattuck Ave, Berkeley, CA",
+    "neighborhood": "Downtown",
+    "categories": ["cajun", "american"],
+    "sourceUrl": "https://toast.app/r/angelines-louisiana-kitchen-2261-shattuck-ave/order/r-90c9b4dd-6eb2-49f7-b961-a7b9f47b2b06",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {"id":"grilled-andouille","name":"Grilled Andouille","priceCents":1199,"tags":["spicy","savory"]},
+      {"id":"house-salad","name":"House Salad","priceCents":1399,"tags":["light"]},
+      {"id":"beignets","name":"Beignets","priceCents":899,"tags":["sweet"]},
+      {"id":"cup-of-gumbo","name":"Cup of Gumbo","priceCents":850,"tags":["savory"]}
+    ]
+  },
+  {
+    "id": "thai-table-berkeley",
+    "name": "Thai Table",
+    "address": "913 University Ave, Berkeley, CA",
+    "categories": ["thai"],
+    "sourceUrl": "https://www.thaitableberkeley.com/uploads/b/be17dbd0-06a0-11ea-a321-4f40d72fcd62/26b9c470-26ff-11f0-be2f-13cf675f0860.pdf",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {"id":"lao-papaya-salad","name":"Lao Papaya Salad","priceCents":1495,"tags":["spicy","light"]},
+      {"id":"larb-tofu","name":"Larb Tofu","priceCents":1595,"tags":["spicy","vegetarian","vegan"]},
+      {"id":"mango-sticky-rice","name":"Sweet Coconut Black Sticky Rice with Fresh Mango","priceCents":1495,"tags":["sweet"]}
+    ]
+  },
+  {
+    "id": "top-dog-southside",
+    "name": "Top Dog",
+    "address": "2534 Durant Ave, Berkeley, CA",
+    "neighborhood": "Southside",
+    "categories": ["hot dogs"],
+    "sourceUrl": "https://topdoghotdogs.com/themenu.html",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {"id":"hot-link","name":"Hot Link","tags":["spicy","savory"]},
+      {"id":"lemon-chicken","name":"Lemon Chicken","tags":["savory"]},
+      {"id":"the-wienie","name":"The Wienie","tags":["vegetarian","savory"]}
+    ]
+  },
+  {
+    "id": "berkeley-4751ea54b7",
+    "name": "Sweet Basil Thai",
+    "address": "1736 Solano Ave, Berkeley, CA",
+    "categories": ["thai"],
+    "sourceUrl": "https://sweetbasilberkeley.com/menu",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {"id":"tofu-tod","name":"Tofu Tod","priceCents":1050,"tags":["savory"]},
+      {"id":"roti-three-curries","name":"Roti 3 Curries","priceCents":1250,"tags":["savory"]},
+      {"id":"goong-gra-bog","name":"Goong Gra Bog","priceCents":1350,"tags":["savory"]}
+    ]
+  }
+]

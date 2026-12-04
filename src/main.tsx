@@ -1,4 +1,5 @@
-import { sourceLink } from './source-link';
+import { QuickPick } from './components/QuickPick';
+import { RestaurantCard } from './components/RestaurantCard';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import { catalogPrompts } from './catalog-search';
@@ -6,30 +7,6 @@ import { ask, browseCatalog, type Message, type Recommendation } from './chat';
 import './style.css';
 
 type Turn = { question: string; reply: string; recommendations: Recommendation[] };
-const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
-
-function Restaurant({ restaurant }: { restaurant: Recommendation }) {
-  const source = sourceLink(restaurant.sourceUrl);
-  const mapQuery = encodeURIComponent([restaurant.name, restaurant.address ?? 'Berkeley, CA'].join(' '));
-  const maps = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
-  return (
-    <article className="restaurant">
-      {restaurant.neighborhood && <div className="neighborhood">{restaurant.neighborhood}</div>}
-      <h3>{restaurant.name}</h3>
-      {restaurant.address && <p>{restaurant.address}</p>}
-      {restaurant.item && <p>{restaurant.item.name}</p>}
-      {typeof restaurant.item?.priceCents === 'number' && (
-        <p className="price">{currency.format(restaurant.item.priceCents / 100)}</p>
-      )}
-      {(restaurant.item?.tags ?? restaurant.categories)?.length ? <p className="tags">{(restaurant.item?.tags ?? restaurant.categories)?.join(' · ')}</p> : null}
-      {restaurant.verifiedOn && <p className="tags">Menu checked {restaurant.verifiedOn}</p>}
-      {restaurant.sourceDate && <p className="tags">Listing dated {restaurant.sourceDate}. Confirm before visiting.</p>}
-      <p><a href={maps} target="_blank" rel="noreferrer">Find on Maps ↗</a></p>
-      {source && <a href={source} target="_blank" rel="noreferrer">{restaurant.sourceDate ? 'Listing source' : 'Menu source'} ↗</a>}
-    </article>
-  );
-}
-
 function App() {
   const [draft, setDraft] = useState('');
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -89,6 +66,8 @@ function App() {
         <p>Find a Berkeley restaurant for whatever you’re craving.</p>
       </section>
 
+      <QuickPick />
+
       <section className="chat" aria-label="Restaurant chat">
         {turns.length === 0 && !pending && (
           <div className="examples">
@@ -104,7 +83,7 @@ function App() {
               <p className="answer">{turn.reply}</p>
               {!!turn.recommendations.length && (
                 <div className="recommendations">
-                  {turn.recommendations.map((restaurant) => <Restaurant key={restaurant.id} restaurant={restaurant} />)}
+                  {turn.recommendations.map((restaurant) => <RestaurantCard key={restaurant.id} restaurant={restaurant} />)}
                 </div>
               )}
             </div>

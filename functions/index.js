@@ -1,3 +1,5 @@
+import { randomUUID } from 'node:crypto';
+import { parseQuickQuestion, rankRestaurants, validateIntent, withPilotMenus } from './rank.js';
 import { initializeApp } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
 import { error as logError } from 'firebase-functions/logger';
@@ -23,6 +25,34 @@ async function reserveRequest(now = new Date()) {
   });
 }
 
+async function readCatalog() {
+  let snapshot;
+  try {
+    snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes').limit(500).get();
+  } catch (error) {
+    logError('Restaurant catalog read failed', { code: error?.code });
+    throw new HttpsError('unavailable', 'The restaurant catalog could not be loaded. Try again shortly.');
+  }
+  return snapshot.docs.map((doc) => ({ ...doc.data(), id: doc.id }))
+    .filter((restaurant) => typeof restaurant.name === 'string' && Array.isArray(restaurant.menu));
+}
+
+export const restaurantPick = onCall({
+  region: 'us-central1',
+  cors: [/^http:\/\/localhost(?::\d+)?$/, 'https://jayana-cpc.github.io'],
+  maxInstances: 3,
+  timeoutSeconds: 15,
+}, async ({ auth, data }) => {
+  if (!auth) throw new HttpsError('unauthenticated', 'Refresh to reconnect to the catalog.');
+  const intent = validateIntent(data?.intent);
+  if (!intent) throw new HttpsError('invalid-argument', 'Choose valid quick-pick filters.');
+  return {
+    ...rankRestaurants(withPilotMenus(await readCatalog()), intent),
+    mode: intent.mode,
+    requestId: randomUUID(),
+  };
+});
+
 export const restaurantChat = onCall({
   region: 'us-central1',
   cors: [/^http:\/\/localhost(?::\d+)?$/, 'https://jayana-cpc.github.io'],
@@ -35,15 +65,9 @@ export const restaurantChat = onCall({
   const messages = validateMessages(data?.messages);
   if (!messages) throw new HttpsError('invalid-argument', 'Enter a message of up to 800 characters.');
 
-  let snapshot;
-  try {
-    snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes').limit(500).get();
-  } catch (error) {
-    logError('Restaurant catalog read failed', { code: error?.code });
-    throw new HttpsError('unavailable', 'The restaurant catalog could not be loaded. Try again shortly.');
-  }
-  const catalog = snapshot.docs.map((doc) => ({ ...doc.data(), id: doc.id }))
-    .filter((restaurant) => typeof restaurant.name === 'string' && Array.isArray(restaurant.menu));
+  const catalog = await readCatalog();
+  const intent = messages.length === 1 ? parseQuickQuestion(messages[0].content) : null;
+  if (intent) return rankRestaurants(withPilotMenus(catalog), intent);
   if (!catalog.length) {
     return { reply: 'The Berkeley restaurant catalog is empty. Try again after restaurants have been added.', recommendations: [] };
   }

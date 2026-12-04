@@ -72,3 +72,27 @@ Once Firebase and Pages are deployed, open the published site and verify that:
 - A follow-up like “Which of those works for a group?” uses the prior answer and acknowledges missing group information.
 - “Find me spicy dishes under $10” only shows matches with a known item price below $10.
 - A question about live hours reports the missing data.
+
+### Quick picks
+
+Budget filters apply to listed item prices before tax and fees. Quick picks can use
+the authenticated `restaurantPick` callable without consuming chat quota. The
+frontend uses the same ranker and bundled catalog if the callable is unavailable.
+Source-checked pilot menus live in `functions/pilot-menus.json`. Firestore records
+with a verified menu take precedence over the pilot. Listings without verified
+menus can appear as leads for requests that do not require item facts.
+
+Accept, reject, and undo are scoped to the current decision in the page. Reset
+clears both the filters and the decision. The app does not send feedback events
+to Firestore.
+
+Deploy both callables after authenticating with the Firebase project:
+
+```sh
+firebase deploy --only functions:restaurantPick,functions:restaurantChat --project crup-project
+```
+
+For a demo, choose Spicy and Under $15, reject the first pick, undo, and then
+accept a pick to open directions. Try the same prompt in a fresh chat. Run
+`npm test` for ranking fixtures and `npm run build` for the production build.
+The five-venue pilot is a starting point for wider menu verification.
