@@ -560,7 +560,13 @@
       }
     ],
     "neighborhood": "Southside",
-    "notes": "The official website confirms frozen yogurt but does not publish prices. Flavors rotate; confirm today’s selection."
+    "notes": "The official website confirms frozen yogurt but does not publish prices. Flavors rotate; confirm today’s selection.",
+    "publishedHours": {
+      "text": "Daily noon–11pm; confirm holiday exceptions.",
+      "sourceUrl": "https://yogurtpark.com/",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    }
   },
   {
     "id": "berkeley-cfa2af884b",
@@ -651,5 +657,313 @@
     ],
     "neighborhood": "Downtown",
     "notes": "Daily pizza toppings and salad ingredients change. Confirm the day’s menu before ordering."
+  },
+  {
+    "id": "berkeley-4e8e674617",
+    "name": "Gioia Pizzeria",
+    "address": "1586 Hopkins St, Berkeley, CA",
+    "categories": [
+      "pizza"
+    ],
+    "sourceUrl": "https://www.gioiapizzeria.com/menus-berkeley",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "0",
+        "name": "Formaggio whole pizza",
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "priceCents": 2900,
+        "categories": [
+          "pizza"
+        ]
+      },
+      {
+        "id": "1",
+        "name": "Funghi whole pizza",
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "priceCents": 3800,
+        "categories": [
+          "pizza"
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Salsiccia whole pizza",
+        "tags": [
+          "spicy",
+          "savory"
+        ],
+        "priceCents": 3800,
+        "categories": [
+          "pizza"
+        ]
+      },
+      {
+        "id": "3",
+        "name": "Caesar Salad",
+        "tags": [
+          "light"
+        ],
+        "priceCents": 1300,
+        "categories": [
+          "salad"
+        ]
+      },
+      {
+        "id": "4",
+        "name": "Cannoli",
+        "tags": [
+          "sweet"
+        ],
+        "priceCents": 800,
+        "categories": [
+          "dessert"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berkeley-8ee4ffc962",
+    "name": "Asha Tea House",
+    "address": "2086 University Ave, Berkeley, CA",
+    "categories": [
+      "tea",
+      "ice cream"
+    ],
+    "sourceUrl": "https://ashateahouse.com/pages/locations",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "0",
+        "name": "Soft serve (rotating flavors)",
+        "tags": [
+          "sweet"
+        ],
+        "categories": [
+          "ice cream"
+        ]
+      },
+      {
+        "id": "1",
+        "name": "Ginger honey herbal tea",
+        "tags": [],
+        "categories": [
+          "tea"
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Rooibos herbal tea",
+        "tags": [],
+        "categories": [
+          "tea"
+        ]
+      }
+    ],
+    "publishedHours": {
+      "text": "Mon–Tue, Thu, Sun 10am–6pm; Fri–Sat 10am–6:30pm; Wed closed.",
+      "sourceUrl": "https://ashateahouse.com/pages/locations",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    },
+    "neighborhood": "Downtown"
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "address": "2181 Shattuck Ave, Berkeley, CA",
+    "categories": [
+      "pizza",
+      "pub"
+    ],
+    "sourceUrl": "https://www.jupiterbeer.com/menu/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "0",
+        "name": "Caprese salad (small)",
+        "tags": [
+          "vegetarian",
+          "light"
+        ],
+        "priceCents": 1500,
+        "categories": [
+          "salad"
+        ]
+      },
+      {
+        "id": "1",
+        "name": "Peach Bread Pudding",
+        "tags": [
+          "sweet"
+        ],
+        "priceCents": 800,
+        "categories": [
+          "dessert"
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Cast Iron Cookie",
+        "tags": [
+          "sweet"
+        ],
+        "priceCents": 1200,
+        "categories": [
+          "dessert"
+        ]
+      }
+    ],
+    "neighborhood": "Downtown",
+    "publishedHours": {
+      "text": "Sun–Thu 11:30am–10pm; Fri–Sat 11:30am–11pm. Holiday exceptions apply.",
+      "sourceUrl": "https://www.jupiterbeer.com/",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    }
+  },
+  {
+    "id": "ippuku",
+    "name": "Ippuku",
+    "address": "2130 Center St, Berkeley, CA",
+    "categories": [
+      "japanese",
+      "yakitori"
+    ],
+    "sourceUrl": "https://ippukuberkeley.com/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "0",
+        "name": "Charcoal grilled yakitori",
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "japanese",
+          "yakitori"
+        ]
+      }
+    ],
+    "publishedHours": {
+      "text": "Sun–Thu 5pm–10pm; Fri–Sat 5pm–11pm. Last call approximately 30 minutes before closing.",
+      "sourceUrl": "https://ippukuberkeley.com/",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    },
+    "neighborhood": "Downtown"
+  },
+  {
+    "id": "gather",
+    "name": "Gather",
+    "address": "2200 Oxford St, Berkeley, CA",
+    "categories": [
+      "american"
+    ],
+    "sourceUrl": "https://gatherberkeley.com/menu",
+    "verifiedOn": "2026-12-03",
+    "menu": [],
+    "publishedHours": {
+      "text": "Mon–Fri 11am–2pm and 4pm–8:30pm; Sat–Sun 10am–2pm and 4pm–8:30pm.",
+      "sourceUrl": "https://gatherberkeley.com/menu",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    },
+    "neighborhood": "Downtown",
+    "notes": "The published menu includes catering platters; platter prices are not individual meal prices."
+  },
+  {
+    "id": "berkeley-f3014cd763",
+    "name": "The Smokehouse",
+    "address": "3115 Telegraph Ave, Berkeley, CA 94705",
+    "sourceUrl": "https://www.eatsmokehouse.com/",
+    "categories": [
+      "burgers",
+      "sandwiches",
+      "hot dogs"
+    ],
+    "menu": [
+      {
+        "id": "0",
+        "name": "Hamburger",
+        "priceCents": 669,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "burgers"
+        ]
+      },
+      {
+        "id": "1",
+        "name": "Cheeseburger",
+        "priceCents": 779,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "burgers"
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Veggie Burger",
+        "priceCents": 799,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "burgers"
+        ]
+      },
+      {
+        "id": "3",
+        "name": "Grilled Cheese",
+        "priceCents": 339,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "sandwiches"
+        ]
+      },
+      {
+        "id": "4",
+        "name": "Milkshake",
+        "priceCents": 589,
+        "tags": [
+          "sweet"
+        ],
+        "categories": [
+          "dessert"
+        ]
+      },
+      {
+        "id": "5",
+        "name": "Hot Dog",
+        "priceCents": 559,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "hot dogs"
+        ]
+      }
+    ],
+    "verifiedOn": "2026-12-03",
+    "publishedHours": {
+      "text": "Mon–Thu 10:30am–11pm; Fri–Sat 10:30am–midnight; Sun 10:30am–10pm.",
+      "sourceUrl": "https://www.eatsmokehouse.com/",
+      "checkedOn": "2026-12-03",
+      "timezone": "America/Los_Angeles"
+    }
   }
 ]

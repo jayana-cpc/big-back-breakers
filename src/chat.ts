@@ -45,6 +45,7 @@ export type Recommendation = {
   verifiedOn?: string;
   reason?: string;
   notes?: string;
+  publishedHours?: { text: string; sourceUrl: string; checkedOn: string; timezone: string };
   item: { id?: string; name: string; priceCents?: number; tags?: string[]; categories?: string[] } | null;
 };
 type Response = { reply: string; recommendations: Recommendation[] };

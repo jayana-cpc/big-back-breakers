@@ -101,6 +101,7 @@ function rank(catalog, intent, random) {
         id: restaurant.id, name: restaurant.name, address: restaurant.address,
         categories: restaurant.categories, neighborhood: restaurant.neighborhood,
         notes: restaurant.notes,
+        publishedHours: restaurant.publishedHours,
         sourceDate: restaurant.sourceDate, sourceUrl: item?.sourceUrl ?? restaurant.sourceUrl,
         verifiedOn: item ? (item.verifiedOn ?? restaurant.verifiedOn) : undefined,
         item: item ? { id: item.id, name: item.name, priceCents: price ?? undefined, tags: item.tags, categories: item.categories } : null,

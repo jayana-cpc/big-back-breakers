@@ -79,7 +79,7 @@ Budget filters apply to listed item prices before tax and fees. Quick picks can 
 the authenticated `restaurantPick` callable without consuming chat quota. The
 frontend uses the same ranker and bundled catalog if the callable is unavailable.
 Source-checked menus live in `functions/pilot-menus.json`. The bundled enrichment
-contains 15 venues, 49 menu entries, and 42 listed prices checked on December 3,
+contains 21 venues, 67 menu entries, and 56 listed prices checked on December 3,
 2026. It supplements the historical listings locally and in both server callables,
 including general AI chat. Firestore records with a nonempty, source-checked menu
 take precedence over the bundle. Empty or unverified historical menus receive the
@@ -130,3 +130,48 @@ unknown-price exclusion, rejection, and actionable filter suggestions. Some
 combinations still lack evidence; menu coverage remains a curated subset of the
 historical directory. Updating the frontend refreshes local saved picks; deploy
 both callables above to update server recommendations and AI chat as well.
+
+### Additional catalog coverage
+
+All 311 historical listings were reviewed for category consistency; 39 records had
+category spelling/case normalized without adding unsupported menu facts. Additional
+source-checked records cover Smokehouse, GIOIA, Asha Tea House, Jupiter, Ippuku,
+and Gather. Gather currently has venue details only: its retrieved catering menu
+was not treated as an individual dining menu.
+
+Published hours include their own source, check date, and Pacific timezone. Cards
+show these schedules with a reminder to confirm before visiting. They are not live
+open/closed status and may have holiday exceptions. Hours are forwarded to AI chat;
+the local category search still cannot answer live availability questions.
+
+Additional evidence: [Smokehouse](https://www.eatsmokehouse.com/),
+[GIOIA Berkeley menu](https://www.gioiapizzeria.com/menus-berkeley),
+[Asha locations](https://ashateahouse.com/pages/locations),
+[Jupiter menu](https://www.jupiterbeer.com/menu/),
+[Jupiter hours](https://www.jupiterbeer.com/),
+[Ippuku](https://ippukuberkeley.com/), and
+[Gather](https://gatherberkeley.com/menu).
+Most historical directory entries still have no independently checked menu or
+hours; their original source dates remain historical, not current verification.
+
+### Sync enriched records into Firestore
+
+The original seed importer skips existing IDs. To update historical records with
+bundled menu details and published hours, use the dedicated sync instead:
+
+```sh
+node functions/sync-catalog.js # local preview; no credentials required
+npm --prefix functions ci
+gcloud auth application-default login
+node functions/sync-catalog.js --apply
+```
+
+This targets `crup-project/bbbRestaurants` (or `demo-bbb` when
+`FIRESTORE_EMULATOR_HOST` is set). It syncs only the 21 enriched record IDs,
+preserves other documents, and keeps existing source-checked Firestore menus in
+preference to bundled menus. Empty or historical menus receive the enrichment.
+Deploy both callables after syncing so published hours are read and returned:
+
+```sh
+firebase deploy --only functions:restaurantPick,functions:restaurantChat --project crup-project
+```

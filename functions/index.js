@@ -28,7 +28,7 @@ async function reserveRequest(now = new Date()) {
 async function readCatalog() {
   let snapshot;
   try {
-    snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes').limit(500).get();
+    snapshot = await db.collection('bbbRestaurants').select('name', 'neighborhood', 'address', 'sourceUrl', 'sourceDate', 'verifiedOn', 'categories', 'menu', 'notes', 'publishedHours').limit(500).get();
   } catch (error) {
     logError('Restaurant catalog read failed', { code: error?.code });
     throw new HttpsError('unavailable', 'The restaurant catalog could not be loaded. Try again shortly.');

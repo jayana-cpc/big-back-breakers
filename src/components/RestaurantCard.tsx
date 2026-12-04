@@ -25,6 +25,9 @@ export function RestaurantCard({ restaurant, primary = false, accepted = false }
       {restaurant.verifiedOn && <p className="tags">Menu checked {restaurant.verifiedOn}</p>}
       {restaurant.reason && <p>{restaurant.reason}</p>}
       {restaurant.notes && <p className="tags">{restaurant.notes}</p>}
+      {restaurant.publishedHours && <p className="tags">Published hours: {restaurant.publishedHours.text}{' '}
+        <a href={sourceLink(restaurant.publishedHours.sourceUrl) ?? undefined} target="_blank" rel="noreferrer">Hours source</a>
+        {' '}· Checked {restaurant.publishedHours.checkedOn} · Pacific time. Confirm before visiting.</p>}
       {restaurant.reason && !restaurant.item && !restaurant.sourceDate && <p className="tags">Listing lead · Confirm details before visiting.</p>}
       {restaurant.sourceDate && !restaurant.item && <p className="tags">Listing lead · Listed {restaurant.sourceDate}. Confirm before visiting.</p>}
       <p><a href={maps} target="_blank" rel="noreferrer">{accepted ? 'Get directions' : 'Find on Maps'}</a></p>

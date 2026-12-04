@@ -87,3 +87,15 @@ test('bundled menus have unique venue/item IDs, dated HTTPS evidence and integer
     }
   }
 });
+
+test('published hours retain their evidence in ranked cards', () => {
+  const restaurant = menus.find(({ name }) => name === 'The Smokehouse');
+  const result = rankRestaurants([restaurant], parseQuickQuestion('Burgers under $10'));
+  assert.equal(result.recommendations[0].publishedHours.timezone, 'America/Los_Angeles');
+  assert.equal(result.recommendations[0].publishedHours.sourceUrl, restaurant.sourceUrl);
+  for (const record of menus.filter((record) => record.publishedHours)) {
+    assert.match(record.publishedHours.sourceUrl, /^https:\/\//);
+    assert.match(record.publishedHours.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(record.publishedHours.text);
+  }
+});
