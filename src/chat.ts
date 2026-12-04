@@ -15,6 +15,7 @@ const app = initializeApp(useEmulators ? {
   storageBucket: 'crup-project.firebasestorage.app',
   messagingSenderId: '1059382916583',
   appId: '1:1059382916583:web:631fc2d4037c9553697942',
+  measurementId: 'G-VLKHLD8YE1',
 });
 const auth = getAuth(app);
 const functions = getFunctions(app, 'us-central1');
@@ -22,6 +23,14 @@ const functions = getFunctions(app, 'us-central1');
 if (useEmulators) {
   connectAuthEmulator(auth, 'http://localhost:9099');
   connectFunctionsEmulator(functions, 'localhost', 5001);
+}
+
+if (import.meta.env.PROD && app.options.measurementId) {
+  void import('firebase/analytics').then(async ({ getAnalytics, isSupported }) => {
+    if (await isSupported()) getAnalytics(app);
+  }).catch((error: unknown) => {
+    console.warn('Firebase Analytics could not be initialized.', error);
+  });
 }
 
 export type Message = { role: 'user' | 'assistant'; content: string };
