@@ -3,13 +3,41 @@
     "id": "berkeley-0751f894f8",
     "name": "The Cheese Board Pizza",
     "address": "1512 Shattuck Ave, Berkeley, CA",
-    "categories": ["pizza"],
+    "categories": [
+      "pizza"
+    ],
     "sourceUrl": "https://cheeseboardcollective.coop/pizza/pizza-schedule/",
     "verifiedOn": "2026-12-03",
     "menu": [
-      {"id":"slice","name":"Slice of pizza","priceCents":325,"tags":["vegetarian","savory"]},
-      {"id":"half-pizza","name":"Half pizza","priceCents":1300,"tags":["vegetarian","savory"]},
-      {"id":"soft-serve","name":"Soft serve ice cream","priceCents":575,"tags":["sweet"]}
+      {
+        "id": "slice",
+        "name": "Slice of pizza",
+        "priceCents": 325,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "half-pizza",
+        "name": "Half pizza",
+        "priceCents": 1300,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "soft-serve",
+        "name": "Soft serve ice cream",
+        "priceCents": 575,
+        "tags": [
+          "sweet"
+        ],
+        "categories": [
+          "ice cream"
+        ]
+      }
     ]
   },
   {
@@ -17,27 +45,85 @@
     "name": "Angeline’s Louisiana Kitchen",
     "address": "2261 Shattuck Ave, Berkeley, CA",
     "neighborhood": "Downtown",
-    "categories": ["cajun", "american"],
+    "categories": [
+      "cajun",
+      "american"
+    ],
     "sourceUrl": "https://toast.app/r/angelines-louisiana-kitchen-2261-shattuck-ave/order/r-90c9b4dd-6eb2-49f7-b961-a7b9f47b2b06",
     "verifiedOn": "2026-12-03",
     "menu": [
-      {"id":"grilled-andouille","name":"Grilled Andouille","priceCents":1199,"tags":["spicy","savory"]},
-      {"id":"house-salad","name":"House Salad","priceCents":1399,"tags":["light"]},
-      {"id":"beignets","name":"Beignets","priceCents":899,"tags":["sweet"]},
-      {"id":"cup-of-gumbo","name":"Cup of Gumbo","priceCents":850,"tags":["savory"]}
+      {
+        "id": "grilled-andouille",
+        "name": "Grilled Andouille",
+        "priceCents": 1199,
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      },
+      {
+        "id": "house-salad",
+        "name": "House Salad",
+        "priceCents": 1399,
+        "tags": [
+          "light"
+        ]
+      },
+      {
+        "id": "beignets",
+        "name": "Beignets",
+        "priceCents": 899,
+        "tags": [
+          "sweet"
+        ]
+      },
+      {
+        "id": "cup-of-gumbo",
+        "name": "Cup of Gumbo",
+        "priceCents": 850,
+        "tags": [
+          "savory"
+        ]
+      }
     ]
   },
   {
     "id": "thai-table-berkeley",
     "name": "Thai Table",
     "address": "913 University Ave, Berkeley, CA",
-    "categories": ["thai"],
+    "categories": [
+      "thai"
+    ],
     "sourceUrl": "https://www.thaitableberkeley.com/uploads/b/be17dbd0-06a0-11ea-a321-4f40d72fcd62/26b9c470-26ff-11f0-be2f-13cf675f0860.pdf",
     "verifiedOn": "2026-12-03",
     "menu": [
-      {"id":"lao-papaya-salad","name":"Lao Papaya Salad","priceCents":1495,"tags":["spicy","light"]},
-      {"id":"larb-tofu","name":"Larb Tofu","priceCents":1595,"tags":["spicy","vegetarian","vegan"]},
-      {"id":"mango-sticky-rice","name":"Sweet Coconut Black Sticky Rice with Fresh Mango","priceCents":1495,"tags":["sweet"]}
+      {
+        "id": "lao-papaya-salad",
+        "name": "Lao Papaya Salad",
+        "priceCents": 1495,
+        "tags": [
+          "spicy",
+          "light"
+        ]
+      },
+      {
+        "id": "larb-tofu",
+        "name": "Larb Tofu",
+        "priceCents": 1595,
+        "tags": [
+          "spicy",
+          "vegetarian",
+          "vegan"
+        ]
+      },
+      {
+        "id": "mango-sticky-rice",
+        "name": "Sweet Coconut Black Sticky Rice with Fresh Mango",
+        "priceCents": 1495,
+        "tags": [
+          "sweet"
+        ]
+      }
     ]
   },
   {
@@ -45,26 +131,525 @@
     "name": "Top Dog",
     "address": "2534 Durant Ave, Berkeley, CA",
     "neighborhood": "Southside",
-    "categories": ["hot dogs"],
+    "categories": [
+      "hot dogs"
+    ],
     "sourceUrl": "https://topdoghotdogs.com/themenu.html",
     "verifiedOn": "2026-12-03",
     "menu": [
-      {"id":"hot-link","name":"Hot Link","tags":["spicy","savory"]},
-      {"id":"lemon-chicken","name":"Lemon Chicken","tags":["savory"]},
-      {"id":"the-wienie","name":"The Wienie","tags":["vegetarian","savory"]}
+      {
+        "id": "hot-link",
+        "name": "Hot Link",
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      },
+      {
+        "id": "lemon-chicken",
+        "name": "Lemon Chicken",
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "the-wienie",
+        "name": "The Wienie",
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      }
     ]
   },
   {
     "id": "berkeley-4751ea54b7",
     "name": "Sweet Basil Thai",
     "address": "1736 Solano Ave, Berkeley, CA",
-    "categories": ["thai"],
+    "categories": [
+      "thai"
+    ],
     "sourceUrl": "https://sweetbasilberkeley.com/menu",
     "verifiedOn": "2026-12-03",
     "menu": [
-      {"id":"tofu-tod","name":"Tofu Tod","priceCents":1050,"tags":["savory"]},
-      {"id":"roti-three-curries","name":"Roti 3 Curries","priceCents":1250,"tags":["savory"]},
-      {"id":"goong-gra-bog","name":"Goong Gra Bog","priceCents":1350,"tags":["savory"]}
+      {
+        "id": "tofu-tod",
+        "name": "Tofu Tod",
+        "priceCents": 1050,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "roti-three-curries",
+        "name": "Roti 3 Curries",
+        "priceCents": 1250,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "goong-gra-bog",
+        "name": "Goong Gra Bog",
+        "priceCents": 1350,
+        "tags": [
+          "savory"
+        ]
+      }
     ]
+  },
+  {
+    "id": "ibs-berkeley",
+    "name": "IB’s Berkeley",
+    "address": "2513 Durant Ave, Berkeley, CA",
+    "categories": [
+      "burgers"
+    ],
+    "sourceUrl": "https://ibscheesesteaks.com/best-burgers-berkeley/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "cheeseburger",
+        "name": "Cheeseburger",
+        "priceCents": 1100,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "bacon-cheeseburger",
+        "name": "Bacon Cheeseburger",
+        "priceCents": 1300,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "mushroom-swiss",
+        "name": "Mushroom & Swiss Burger",
+        "priceCents": 1300,
+        "tags": [
+          "savory"
+        ]
+      }
+    ],
+    "neighborhood": "Southside"
+  },
+  {
+    "id": "berkeley-5a8e713aba",
+    "name": "Bongo Burger",
+    "address": "2505 Dwight Way, Berkeley, CA",
+    "categories": [
+      "burgers"
+    ],
+    "sourceUrl": "https://withbites.com/merchants/bongoburger",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "all-american",
+        "name": "All American Burger",
+        "priceCents": 995,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "spicy-chicken",
+        "name": "Spicy Chicken Burger",
+        "priceCents": 995,
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      },
+      {
+        "id": "black-bean",
+        "name": "Black Bean Burger",
+        "priceCents": 1095,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "falafel-wrap",
+        "name": "Falafel Wrap",
+        "priceCents": 845,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "falafel"
+        ]
+      },
+      {
+        "id": "baklava",
+        "name": "Baklava",
+        "priceCents": 295,
+        "tags": [
+          "sweet"
+        ],
+        "categories": [
+          "dessert"
+        ]
+      }
+    ],
+    "neighborhood": "Southside"
+  },
+  {
+    "id": "berkeley-b9cf6ca283",
+    "name": "La Val’s Pizza",
+    "address": "1834 Euclid Ave, Berkeley, CA",
+    "categories": [
+      "pizza"
+    ],
+    "sourceUrl": "https://order.toasttab.com/online/lavals-pizza-1834-euclid-ave",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "cheese-slice",
+        "name": "Cheese Slice",
+        "priceCents": 449,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "pepperoni-slice",
+        "name": "Pepperoni Slice",
+        "priceCents": 524,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "veggie-slice",
+        "name": "Veggie G Slice",
+        "priceCents": 574,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      }
+    ],
+    "neighborhood": "Northside"
+  },
+  {
+    "id": "la-burrita-euclid",
+    "name": "La Burrita Euclid",
+    "address": "1832 Euclid Ave, Berkeley, CA",
+    "categories": [
+      "mexican",
+      "tacos",
+      "burritos"
+    ],
+    "sourceUrl": "https://withbites.com/merchants/laburritaeuclid",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "chicken-burrito",
+        "name": "Large Pollo Burrito",
+        "priceCents": 1457,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "burritos"
+        ]
+      },
+      {
+        "id": "cheese-quesadilla",
+        "name": "Cheese Quesadilla",
+        "priceCents": 849,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "quesadillas"
+        ]
+      },
+      {
+        "id": "veggie-taco",
+        "name": "Veggie Taco",
+        "priceCents": 444,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "tacos"
+        ]
+      }
+    ],
+    "neighborhood": "Northside"
+  },
+  {
+    "id": "berkeley-293a571cec",
+    "name": "Tacos Sinaloa",
+    "address": "2384 Telegraph Ave, Berkeley, CA",
+    "categories": [
+      "mexican",
+      "tacos",
+      "burritos"
+    ],
+    "sourceUrl": "https://order.toasttab.com/online/tacos-sinaloa-telegraph-2384-telegraph-ave",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "taco-asada",
+        "name": "Taco Asada",
+        "priceCents": 450,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "tacos"
+        ]
+      },
+      {
+        "id": "taco-pollo",
+        "name": "Taco Pollo",
+        "priceCents": 400,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "tacos"
+        ]
+      },
+      {
+        "id": "burrito-veggie",
+        "name": "Burrito Veggie",
+        "priceCents": 1300,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "burritos"
+        ]
+      },
+      {
+        "id": "burrito-asada",
+        "name": "Burrito Asada",
+        "priceCents": 1600,
+        "tags": [
+          "savory"
+        ],
+        "categories": [
+          "mexican",
+          "burritos"
+        ]
+      }
+    ],
+    "neighborhood": "Southside"
+  },
+  {
+    "id": "great-china-berkeley",
+    "name": "Great China",
+    "address": "2190 Bancroft Way, Berkeley, CA",
+    "categories": [
+      "chinese"
+    ],
+    "sourceUrl": "https://www.greatchinaberkeley.com/dinner-1",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "spring-rolls",
+        "name": "Spring Rolls (4)",
+        "priceCents": 1095,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "pork-dumplings",
+        "name": "Pork Dumplings (15)",
+        "priceCents": 1795,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "salt-pepper-calamari",
+        "name": "Salt & Pepper Calamari",
+        "priceCents": 1995,
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      }
+    ],
+    "neighborhood": "Downtown",
+    "notes": "Family-style dishes. Pre-booked reservations require a $30 per person food/beverage minimum before tax and gratuity; listed dish prices are not a total meal budget."
+  },
+  {
+    "id": "berkeley-6646579cc7",
+    "name": "Steve’s Korean BBQ",
+    "address": "2521 Durant Ave, Berkeley, CA",
+    "categories": [
+      "korean"
+    ],
+    "sourceUrl": "https://order.online/business/6261/store/7588",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "bbq-chicken",
+        "name": "B.B.Q. Chicken",
+        "priceCents": 1595,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "spicy-bbq-chicken",
+        "name": "Spicy B.B.Q. Chicken",
+        "priceCents": 1650,
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      },
+      {
+        "id": "spicy-bbq-pork",
+        "name": "Spicy B.B.Q. Pork",
+        "priceCents": 1750,
+        "tags": [
+          "spicy",
+          "savory"
+        ]
+      },
+      {
+        "id": "grilled-tofu",
+        "name": "Grilled Tofu with Vegetables",
+        "priceCents": 1695,
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      }
+    ],
+    "neighborhood": "Southside"
+  },
+  {
+    "id": "berkeley-45f566d854",
+    "name": "Yogurt Park",
+    "address": "2433 Durant Ave A, Berkeley, CA",
+    "categories": [
+      "frozen yogurt"
+    ],
+    "sourceUrl": "https://yogurtpark.com/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "frozen-yogurt",
+        "name": "Frozen yogurt",
+        "tags": [
+          "sweet"
+        ]
+      }
+    ],
+    "neighborhood": "Southside",
+    "notes": "The official website confirms frozen yogurt but does not publish prices. Flavors rotate; confirm today’s selection."
+  },
+  {
+    "id": "berkeley-cfa2af884b",
+    "name": "Super Duper Burgers",
+    "address": "2355 Telegraph Ave, Berkeley, CA",
+    "categories": [
+      "burgers"
+    ],
+    "sourceUrl": "https://www.superduperburgers.com/menu/",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "mini-burger",
+        "name": "Mini Burger",
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "veggie-burger",
+        "name": "Veggie Burger",
+        "tags": [
+          "vegetarian",
+          "savory"
+        ]
+      },
+      {
+        "id": "super-salad",
+        "name": "Super Salad",
+        "tags": [
+          "light"
+        ],
+        "categories": [
+          "salad"
+        ]
+      }
+    ],
+    "neighborhood": "Southside",
+    "notes": "The official menu does not publish prices; these items cannot satisfy a budget filter."
+  },
+  {
+    "id": "sliver-shattuck",
+    "name": "SLIVER Shattuck",
+    "address": "2174 Shattuck Ave, Berkeley, CA",
+    "categories": [
+      "pizza"
+    ],
+    "sourceUrl": "https://order.toasttab.com/online/sliver-pizzeria-shattuck-2174-shattuck-ave",
+    "verifiedOn": "2026-12-03",
+    "menu": [
+      {
+        "id": "slice",
+        "name": "Pizza of the Day — 1 Slice",
+        "priceCents": 450,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "two-slices",
+        "name": "Pizza of the Day — 2 Slices",
+        "priceCents": 800,
+        "tags": [
+          "savory"
+        ]
+      },
+      {
+        "id": "salad",
+        "name": "Daily Salad",
+        "priceCents": 950,
+        "tags": [
+          "light"
+        ],
+        "categories": [
+          "salad"
+        ]
+      },
+      {
+        "id": "vegan-cheese",
+        "name": "Vegan Cheese Pizza",
+        "priceCents": 1900,
+        "tags": [
+          "vegan",
+          "vegetarian",
+          "savory"
+        ]
+      }
+    ],
+    "neighborhood": "Downtown",
+    "notes": "Daily pizza toppings and salad ingredients change. Confirm the day’s menu before ordering."
   }
 ]

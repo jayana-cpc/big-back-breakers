@@ -13,7 +13,15 @@ export function withPilotMenus(catalog) {
   const records = new Map(catalog.map((record) => [record.id, record]));
   for (const pilot of pilotMenus) {
     const existing = records.get(pilot.id);
-    if (!existing || (!existing.menu.length && !existing.verifiedOn)) records.set(pilot.id, pilot);
+    // An empty or historical menu must not hide the bundled, source-checked menu.
+    const hasVerifiedMenu = existing?.menu?.some((item) =>
+      /^\d{4}-\d{2}-\d{2}$/.test(item.verifiedOn ?? existing.verifiedOn ?? '') &&
+      /^https:\/\//i.test(item.sourceUrl ?? existing.sourceUrl ?? ''));
+    // The old listing date does not describe the replacement menu source.
+    const { sourceDate: archivedDate, ...listing } = existing ?? {};
+    records.set(pilot.id, hasVerifiedMenu
+      ? { ...pilot, ...existing, neighborhood: existing.neighborhood || pilot.neighborhood }
+      : { ...listing, ...pilot });
   }
   return [...records.values()];
 }
@@ -35,7 +43,7 @@ export function validateIntent(value) {
   };
 }
 
-export function rankRestaurants(catalog, intent, random = Math.random) {
+function rank(catalog, intent, random) {
   const excluded = new Set(intent.excludedRestaurantIds);
   const cap = intent.maxPriceCents;
   const requiredTags = [...intent.flavorTags, ...intent.requiredDietTags];
@@ -63,6 +71,8 @@ export function rankRestaurants(catalog, intent, random = Math.random) {
     let best;
 
     for (const [index, item] of items.entries()) {
+      // Explicit dish categories prevent a salad or dessert from matching burgers/pizza.
+      if (item?.categories && intent.categories.some((category) => !terms(item.categories).includes(category))) continue;
       const tags = terms(item?.tags);
       const price = Number.isInteger(item?.priceCents) && item.priceCents >= 0 ? item.priceCents : null;
       if (cap !== null && price !== null && price > cap) continue;
@@ -90,9 +100,10 @@ export function rankRestaurants(catalog, intent, random = Math.random) {
       best = {
         id: restaurant.id, name: restaurant.name, address: restaurant.address,
         categories: restaurant.categories, neighborhood: restaurant.neighborhood,
+        notes: restaurant.notes,
         sourceDate: restaurant.sourceDate, sourceUrl: item?.sourceUrl ?? restaurant.sourceUrl,
         verifiedOn: item ? (item.verifiedOn ?? restaurant.verifiedOn) : undefined,
-        item: item ? { id: item.id, name: item.name, priceCents: price ?? undefined, tags: item.tags } : null,
+        item: item ? { id: item.id, name: item.name, priceCents: price ?? undefined, tags: item.tags, categories: item.categories } : null,
         reason: facts.join(' '), score, key,
       };
     }
@@ -116,11 +127,29 @@ export function rankRestaurants(catalog, intent, random = Math.random) {
   };
 }
 
+export function rankRestaurants(catalog, intent, random = Math.random) {
+  intent = validateIntent(intent);
+  if (!intent) throw new TypeError('Invalid restaurant filters');
+  const result = rank(catalog, intent, random);
+  if (result.recommendations.length || intent.excludedRestaurantIds.length) return result;
+  const changes = [
+    ...(intent.areaRequired ? [{ label: 'Any area', intent: { ...intent, area: null, areaRequired: false } }] : []),
+    ...(intent.maxPriceCents !== null ? [{ label: 'Any budget', intent: { ...intent, maxPriceCents: null } }] : []),
+    ...(intent.categories.length || intent.flavorTags.length
+      ? [{ label: 'Anything to eat', intent: { ...intent, categories: [], flavorTags: [] } }] : []),
+  ];
+  const suggestions = changes.filter((change) => rank(catalog, change.intent, () => 0).recommendations.length);
+  return {
+    ...result, suggestions,
+    reply: result.reply + (suggestions.length ? ` Available with one change: ${suggestions.map(({ label }) => label).join(', ')}.` : ''),
+  };
+}
+
 export function parseQuickQuestion(question) {
-  const match = /^(?:(?:find|recommend|suggest|show) me )?(?:(?:some|a) )?(?:(spicy|savory|sweet|light) )?(?:(vegetarian|vegan) )?(thai|chinese|korean|mexican|pizza|burgers|froyo|frozen yogurt|sushi|food|options|something)?(?: (under|at most) \$(\d{1,4})(?:\.(\d{2}))?)?(?: in (southside|northside|downtown))?[.!?]?$/i.exec(question.trim());
+  const match = /^(?:(?:find|recommend|suggest|show) me )?(?:(?:some|a) )?(?:(spicy|savory|sweet|light) )?(?:(vegetarian|vegan) )?(thai|chinese|korean|mexican|pizza|burgers|froyo|frozen yogurt|sushi|dishes|food|options|something)?(?: (under|at most) \$(\d{1,4})(?:\.(\d{2}))?)?(?: in (southside|northside|downtown))?[.!?]?$/i.exec(question.trim());
   if (!match) return null;
   const [, flavor, diet, food, limit, dollars, cents, area] = match;
-  const category = food && !['food', 'options', 'something'].includes(food.toLowerCase()) ? food : null;
+  const category = food && !['dishes', 'food', 'options', 'something'].includes(food.toLowerCase()) ? food : null;
   if (!flavor && !diet && !category && !limit && !area) return null;
   return validateIntent({
     maxPriceCents: limit ? Number(dollars) * 100 + Number(cents ?? 0) - Number(limit.toLowerCase() === 'under') : null,

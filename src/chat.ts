@@ -44,7 +44,8 @@ export type Recommendation = {
   sourceUrl?: string;
   verifiedOn?: string;
   reason?: string;
-  item: { id?: string; name: string; priceCents?: number; tags?: string[] } | null;
+  notes?: string;
+  item: { id?: string; name: string; priceCents?: number; tags?: string[]; categories?: string[] } | null;
 };
 type Response = { reply: string; recommendations: Recommendation[] };
 
@@ -52,7 +53,7 @@ const call = httpsCallable<{ messages: Message[] }, Response>(functions, 'restau
 
 export async function browseCatalog(question: string) {
   const { default: catalog } = await import('../catalog/berkeley.json');
-  return searchCatalog(question, catalog, false);
+  return searchCatalog(question, withPilotMenus(catalog), false);
 }
 
 export async function ask(messages: Message[]) {
@@ -65,11 +66,11 @@ export async function ask(messages: Message[]) {
     return data;
   } catch (error) {
     const code = (error as { code?: string })?.code;
-    if (useEmulators || !['functions/unavailable', 'functions/resource-exhausted', 'functions/deadline-exceeded'].includes(code ?? '')) {
+    if (useEmulators || !(code?.startsWith('auth/') || ['functions/unavailable', 'functions/not-found', 'functions/internal', 'functions/resource-exhausted', 'functions/deadline-exceeded'].includes(code ?? ''))) {
       throw error;
     }
     const { default: catalog } = await import('../catalog/berkeley.json');
-    return searchCatalog(question, catalog);
+    return searchCatalog(question, withPilotMenus(catalog));
   }
 }
 

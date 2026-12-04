@@ -19,6 +19,7 @@ export type PickResult = {
   recommendations: Recommendation[];
   reply: string;
   dataStatus: 'verified-match' | 'listing-lead' | 'missing-data' | 'no-match';
+  suggestions?: { label: string; intent: Intent }[];
 };
 
 export function validateIntent(input: unknown): Intent | null;

@@ -65,9 +65,9 @@ export const restaurantChat = onCall({
   const messages = validateMessages(data?.messages);
   if (!messages) throw new HttpsError('invalid-argument', 'Enter a message of up to 800 characters.');
 
-  const catalog = await readCatalog();
+  const catalog = withPilotMenus(await readCatalog());
   const intent = messages.length === 1 ? parseQuickQuestion(messages[0].content) : null;
-  if (intent) return rankRestaurants(withPilotMenus(catalog), intent);
+  if (intent) return rankRestaurants(catalog, intent);
   if (!catalog.length) {
     return { reply: 'The Berkeley restaurant catalog is empty. Try again after restaurants have been added.', recommendations: [] };
   }

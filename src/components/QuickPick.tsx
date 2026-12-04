@@ -81,6 +81,14 @@ export function QuickPick() {
     setError('');
   }
 
+  function useSuggestion(intent: Intent) {
+    setBudget(intent.maxPriceCents === null ? '' : String(intent.maxPriceCents));
+    setCraving(intent.categories.length ? `category:${intent.categories[0] === 'frozen yogurt' ? 'froyo' : intent.categories[0]}`
+      : intent.flavorTags.length ? `flavor:${intent.flavorTags[0]}` : '');
+    setArea(intent.area ?? '');
+    void choose(intent);
+  }
+
   const [primary, ...others] = decision?.result.recommendations ?? [];
   return (
     <section className="quick-pick" aria-labelledby="quick-pick-heading">
@@ -109,6 +117,14 @@ export function QuickPick() {
           : primary ? `Our pick is ${primary.name}.` : decision?.result.reply}
       </div>
       {error && <p role="alert" className="error">{error}</p>}
+      {!primary && !!decision?.result.suggestions?.length && (
+        <div className="pick-actions" aria-label="Available filter changes">
+          {decision.result.suggestions.map(({ label, intent }) => (
+            <button className="secondary" type="button" key={label} disabled={loading}
+              onClick={() => useSuggestion(intent)}>Try {label.toLowerCase()}</button>
+          ))}
+        </div>
+      )}
       {primary && decision && (
         <>
           <RestaurantCard restaurant={primary} primary accepted={decision.accepted} />

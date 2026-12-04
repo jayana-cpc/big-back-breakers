@@ -62,8 +62,24 @@ test('historical prices with no verification are missing data', () => {
 test('fresh Firestore menu details win over the pilot menu', () => {
   const first = withPilotMenus([])[0];
   const edited = { ...first, menu: [{ ...first.menu[0], priceCents: 1111 }] };
-  const result = ranked(withPilotMenus([edited]), { categories: ['pizza'], maxPriceCents: 999 });
+  const result = ranked(withPilotMenus([edited]).filter(({ id }) => id === first.id), { categories: ['pizza'], maxPriceCents: 999 });
   assert.deepEqual(result.recommendations, []);
+});
+
+test('empty dated menus and unverified historical menus receive the bundled details', () => {
+  const first = withPilotMenus([])[0];
+  for (const existing of [
+    { ...first, menu: [] },
+    { ...first, verifiedOn: undefined, menu: [{ name: 'Old dish', priceCents: 1 }] },
+  ]) {
+    assert.deepEqual(withPilotMenus([existing]).find(({ id }) => id === first.id).menu, first.menu);
+  }
+});
+
+test('dish categories prevent dessert and salad from satisfying a cuisine budget', () => {
+  const pizza = withPilotMenus([]).filter(({ categories }) => categories.includes('pizza'));
+  assert.deepEqual(ranked(pizza, { categories: ['pizza'], flavorTags: ['sweet'], maxPriceCents: 999 }).recommendations, []);
+  assert.deepEqual(ranked(pizza, { categories: ['pizza'], flavorTags: ['light'], maxPriceCents: 999 }).recommendations, []);
 });
 
 test('unsupported and conversational requests stay on the existing chat path', () => {

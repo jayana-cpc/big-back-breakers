@@ -78,9 +78,38 @@ Once Firebase and Pages are deployed, open the published site and verify that:
 Budget filters apply to listed item prices before tax and fees. Quick picks can use
 the authenticated `restaurantPick` callable without consuming chat quota. The
 frontend uses the same ranker and bundled catalog if the callable is unavailable.
-Source-checked pilot menus live in `functions/pilot-menus.json`. Firestore records
-with a verified menu take precedence over the pilot. Listings without verified
+Source-checked menus live in `functions/pilot-menus.json`. The bundled enrichment
+contains 15 venues, 49 menu entries, and 42 listed prices checked on December 3,
+2026. It supplements the historical listings locally and in both server callables,
+including general AI chat. Firestore records with a nonempty, source-checked menu
+take precedence over the bundle. Empty or unverified historical menus receive the
+bundled details. Listings without verified
 menus can appear as leads for requests that do not require item facts.
+
+The saved catalog works for quick picks without Firebase credentials or an OpenAI
+key. It includes Southside burgers under $20 (IB’s and Bongo Burger), pizza and
+Mexican options on Northside, and Downtown pizza and Chinese options. Frozen
+yogurt at Yogurt Park has no published price in its official source, so it appears
+with **Any budget**, but is excluded from budget searches. Unsupported filter
+combinations remain empty; buttons offer single-filter changes only when the
+catalog contains a match. A filter changes only when you click its suggestion.
+
+New menu evidence comes from [IB’s](https://ibscheesesteaks.com/best-burgers-berkeley/),
+[Bongo Burger’s ordering menu](https://withbites.com/merchants/bongoburger),
+[La Val’s](https://order.toasttab.com/online/lavals-pizza-1834-euclid-ave),
+[La Burrita Euclid](https://withbites.com/merchants/laburritaeuclid),
+[Tacos Sinaloa Telegraph](https://order.toasttab.com/online/tacos-sinaloa-telegraph-2384-telegraph-ave),
+[Great China](https://www.greatchinaberkeley.com/dinner-1),
+[Steve’s Korean BBQ](https://order.online/business/6261/store/7588),
+[Yogurt Park](https://yogurtpark.com/),
+[Super Duper](https://www.superduperburgers.com/menu/), and
+[SLIVER Shattuck](https://order.toasttab.com/online/sliver-pizzeria-shattuck-2174-shattuck-ave).
+Each enriched record retains its menu source and verification date. Prices are
+the source’s listed item prices; ordering-channel prices and in-store prices may
+differ. Meal totals, live availability, and allergy suitability are not verified.
+Neighborhood tags identify the campus Southside and Northside areas and Downtown
+from the recorded addresses; they are not distance or travel-time estimates.
+Dish categories keep desserts and salads from matching a burger or pizza request.
 
 Accept, reject, and undo are scoped to the current decision in the page. Reset
 clears both the filters and the decision. The app does not send feedback events
@@ -95,4 +124,9 @@ firebase deploy --only functions:restaurantPick,functions:restaurantChat --proje
 For a demo, choose Spicy and Under $15, reject the first pick, undo, and then
 accept a pick to open directions. Try the same prompt in a fresh chat. Run
 `npm test` for ranking fixtures and `npm run build` for the production build.
-The five-venue pilot is a starting point for wider menu verification.
+The test suite checks the actual saved catalog against the reported Southside
+burger search, all 192 quick-pick filter combinations, strict price caps,
+unknown-price exclusion, rejection, and actionable filter suggestions. Some
+combinations still lack evidence; menu coverage remains a curated subset of the
+historical directory. Updating the frontend refreshes local saved picks; deploy
+both callables above to update server recommendations and AI chat as well.

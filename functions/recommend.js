@@ -94,6 +94,7 @@ export function groundReply(result, catalog) {
       sourceDate: restaurant.sourceDate,
       sourceUrl: restaurant.sourceUrl,
       verifiedOn: restaurant.verifiedOn,
+      notes: restaurant.notes,
       item: item ?? null,
     });
     if (recommendations.length === count) break;
